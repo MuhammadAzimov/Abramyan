@@ -2,8 +2,7 @@
 
 public class While
 {
-    static void Main()
-    {
+    
         /*
          //while 1
 
@@ -373,7 +372,7 @@ public class While
         
 
     }
-       }
+       
 
 
 
