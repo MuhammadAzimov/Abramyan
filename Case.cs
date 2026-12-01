@@ -305,8 +305,254 @@ public class Case
             }
 
             Console.WriteLine(c);
-*/
-    }
+
+     
+     
+     
+     //case 11
+     
+    
+     string  c = 'N'; 
+     int n1 = 1;   
+     int n2 = 2;   
+
+
+         switch (c);
+     {
+         case 'N':
+         if (n1 == 1) c = 'W';
+         else if (n1 == -1) c = 'E';
+         else if (n1 == 2) c = 'S';
+         break;
+
+         case 'W':
+         if (n1 == 1) c = 'S';
+         else if (n1 == -1) c = 'N';
+         else if (n1 == 2) c = 'E';
+         break;
+
+         case 'S':
+         if (n1 == 1) c = 'E';
+         else if (n1 == -1) c = 'W';
+         else if (n1 == 2) c = 'N';
+         break;
+
+         case 'E':
+         if (n1 == 1) c = 'N';
+         else if (n1 == -1) c = 'S';
+         else if (n1 == 2) c = 'W';
+         break;
+     }
+
+     switch (c)
+     {
+         case 'N':
+         if (n2 == 1) c = 'W';
+         else if (n2 == -1) c = 'E';
+         else if (n2 == 2) c = 'S';
+         break;
+
+         case 'W':
+         if (n2 == 1) c = 'S';
+         else if (n2 == -1) c = 'N';
+         else if (n2 == 2) c = 'E';
+         break;
+
+         case 'S':
+         if (n2 == 1) c = 'E';
+         else if (n2 == -1) c = 'W';
+         else if (n2 == 2) c = 'N';
+         break;
+
+         case 'E':
+         if (n2 == 1) c = 'N';
+         else if (n2 == -1) c = 'S';
+         else if (n2 == 2) c = 'W';
+         break;
+     }
+
+     Console.WriteLine(c);  
+     
+     
+     
+     
+     //case 12
+
+    int n = 2;
+    double v = 10.0;
+    double r = 0, d = 0, l = 0, s = 0;
+
+         switch (n)
+         {
+             case 1:
+                 r = v;
+             break;
+
+             case 2:
+                 r = v/2;
+             break;
+
+             case 3:
+                 r = v / (2 * 3.14);
+             break;
+
+             case 4:
+             r = Math.Sqrt(v / 3.14);
+             break;
+          
+         }
+         d = 2 * r;
+         l = 2 * 3.14 * r;
+         s = 3.14 * r * r;
+
+         Console.WriteLine($"R = {r}, D = {d}, L = {l}, S = {s}");
+         
+         
+         //case 13
+         
+         int n = 2;
+         double v = 1;
+         double a = 0, c = 0, h = 0, s = 0;
+
+         switch (n)
+         {
+             case 1:
+                 a = v;
+                 break;
+
+             case 2:
+                 a = v / Math.Sqrt(2);
+                 break;
+
+             case 3:
+                 a = v * Math.Sqrt(2);
+                 break;
+
+             case 4:
+                 a = Math.Sqrt(2 * v);
+                 break;
+          
+         }
+         c = a * a;
+         h = c / 2;
+         s = (c / h) * 2;
+
+         Console.WriteLine($"{s} + {c} = {h}");
+         
+     
+         //case 14
+
+           int n = 2;
+             double v = 1;
+             double a = 0, r1 = 0, r2 = 0, s = 0;
+             switch (n)
+             {
+                 case 1:
+                     a = v;
+                     break;
+                 case 2:
+                    a = 2 * Math.Cbrt(3) * v;
+                     break;
+                 case 3:
+                     a = v / 2;
+                     break;
+                 case 4:
+                     s = v;
+                     break;
+             }
+
+             a = Math.Sqrt((4 * s) / Math.Sqrt(3));
+             r1 = a * Math.Sqrt(3) / 6;
+             r2 = 2 * r1;
+             s = a * a * Math.Sqrt(3) / 4;
+             Console.WriteLine($"{a} + {r1} + {r2} = {s}");
+             
+             
+             //case 15
+             int n = 9; 
+             int m = 4;  
+
+             string v = "";
+             string s= "";
+
+             switch (n)
+             {
+                 case 6: v= "six"; break;
+                 case 7: v= "seven"; break;
+                 case 8: v= "eight"; break;
+                 case 9: v= "nine"; break;
+                 case 10:v = "ten"; break;
+                 case 11:v = "jack"; break;
+                 case 12:v = "queen"; break;
+                 case 13:v = "king"; break;
+                 case 14:v = "tuz"; break;
+             }
+
+             switch (m)
+             {
+                 case 1: s= "spades"; break;
+                 case 2: s= "clubs"; break;
+                 case 3: s= "diamonds"; break;
+                 case 4: s= "hearts"; break;
+             }
+
+             Console.WriteLine($"{v}  {s}");
+             //case 16
+             int age = 32; // Аз 20 то 69
+
+             int tens = age / 10;
+             int ones = age % 10;
+
+             string t = "";
+             string o = "";
+
+             switch (tens)
+             {
+                 case 2: t = "twenty"; break;
+                 case 3: t = "thirty"; break;
+                 case 4: t = "forty"; break;
+                 case 5: t = "fifty"; break;
+                 case 6: t = "sixty"; break;
+             }
+
+             switch (ones)
+             {
+                 case 1: o = "-one"; break;
+                 case 2: o = "-two"; break;
+                 case 3: o = "-three"; break;
+                 case 4: o = "-four"; break;
+                 case 5: o = "-five"; break;
+                 case 6: o = "-six"; break;
+                 case 7: o = "-seven"; break;
+                 case 8: o = "-eight"; break;
+                 case 9: o = "-nine"; break;
+             }
+
+             Console.WriteLine($"{t}{o} years");
+             //case 17
+             
+             //case 18
+             
+             //case 19
+             
+             
+             
+             
+             
+             
+             
+             
+             
+     */        
+             
+         }
+         
+         
+         
+         
+         
+       
+    
     
 
 
