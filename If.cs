@@ -602,7 +602,7 @@ Console.WriteLine($"{a} {b} {c}");
     if (a == b && b == c)
     {
         Console.WriteLine(4);
-    }
+    }ъ
     else if (a == b && b == d)
     {
         Console.WriteLine(3);
