@@ -484,14 +484,228 @@ public class Proc
                             {
                                    double a = double.Parse(Console.ReadLine());
                                    double h = double.Parse(Console.ReadLine());
-
                                    Console.WriteLine(TriangleP(a, h));
                             }
                      }
               }
 
-*/
 
+
+       
+       
+       
+       //proc 21
+       static int S(int A, int B)
+       {
+              if (A > B)
+                     return 0;
+
+              int sum = 0;
+              for (int i = A; i <= B; i++)
+              {
+                     sum += i;
+              }
+              return sum;
+       }
+
+       static void Main()
+       {
+              int A = int.Parse(Console.ReadLine());
+              int B = int.Parse(Console.ReadLine());
+              int C = int.Parse(Console.ReadLine());
+
+              Console.WriteLine(S(A, B));
+              Console.WriteLine(S(B, C));
+       }
+       //proc 22
+       static double Calc(double A, double B, int Op)
+       {
+              switch (Op)
+              {
+                     case 1: return A - B;
+                     case 2: return A * B;
+                     case 3: return A / B;
+                     default: return A + B;
+              }
+       }
+
+       static void Main()
+       {
+              double A = double.Parse(Console.ReadLine());
+              double B = double.Parse(Console.ReadLine());
+              int N1 = int.Parse(Console.ReadLine());
+              int N2 = int.Parse(Console.ReadLine());
+              int N3 = int.Parse(Console.ReadLine());
+
+              Console.WriteLine(Calc(A, B, N1));
+              Console.WriteLine(Calc(A, B, N2));
+              Console.WriteLine(Calc(A, B, N3));
+       }
+       //proc 23
+       static int Q(double x, double y)
+       {
+              if (x > 0 && y > 0) return 1;
+              if (x < 0 && y > 0) return 2;
+              if (x < 0 && y < 0) return 3;
+              return 4;
+       }
+
+       static void Main()
+       {
+              for (int i = 1; i <= 3; i++)
+              {
+                     double x = double.Parse(Console.ReadLine());
+                     double y = double.Parse(Console.ReadLine());
+                     Console.WriteLine(Q(x, y));
+              }
+       }
+       //proc 24
+       static bool E(int K)
+       {
+              return K % 2 == 0;
+       }
+
+       static void Main()
+       {
+              int count = 0;
+              for (int i = 1; i <= 10; i++)
+              {
+                     int k = int.Parse(Console.ReadLine());
+                     if (E(k))
+                            count++;
+              }
+              Console.WriteLine(count);
+       }
+       //proc 25
+       static bool Is(int K)
+       {
+              int r = (int)Math.Sqrt(K);
+              return r * r == K;
+       }
+
+       static void Main()
+       {
+              int count = 0;
+              for (int i = 1; i <= 10; i++)
+              {
+                     int k = int.Parse(Console.ReadLine());
+                     if (Is(k))
+                            count++;
+              }
+              Console.WriteLine(count);
+       }
+       //proc 26
+       static bool I(int K)
+       {
+              while (K > 1 && K % 5 == 0)
+              {
+                     K /= 5;
+              }
+              return K == 1;
+       }
+
+       static void Main()
+       {
+              int count = 0;
+              for (int i = 1; i <= 10; i++)
+              {
+                     int k = int.Parse(Console.ReadLine());
+                     if (I(k))
+                            count++;
+              }
+              Console.WriteLine(count);
+       }
+       //proc 27
+       static bool IsPowerN(int K, int N)
+       {
+              while (K > 1 && K % N == 0)
+              {
+                     K /= N;
+              }
+              return K == 1;
+       }
+
+       static void Main()
+       {
+              int N = int.Parse(Console.ReadLine());
+              int count = 0;
+              for (int i = 1; i <= 10; i++)
+              {
+                     int k = int.Parse(Console.ReadLine());
+                     if (IsPowerN(k, N))
+                            count++;
+              }
+              Console.WriteLine(count);
+       }
+       //proc 28
+       static bool q(int N)
+       {
+              for (int i = 2; i * i <= N; i++)
+              {
+                     if (N % i == 0)
+                            return false;
+              }
+              return true;
+       }
+
+       static void Main()
+       {
+              int count = 0;
+              for (int i = 1; i <= 10; i++)
+              {
+                     int n = int.Parse(Console.ReadLine());
+                     if (q(n))
+                            count++;
+              }
+              Console.WriteLine(count);
+       }
+       //proc 29
+       static int D(int K)
+       {
+              int c = 0;
+              while (K > 0)
+              {
+                     c++;
+                     K /= 10;
+              }
+              return c;
+       }
+
+       static void Main()
+       {
+              for (int i = 1; i <= 5; i++)
+              {
+                     int k = int.Parse(Console.ReadLine());
+                     Console.WriteLine(D(k));
+              }
+       }
+       //proc 30
+       static int DigitN(int K, int N)
+       {
+              for (int i = 1; i < N; i++)
+              {
+                     K /= 10;
+              }
+              if (K == 0)
+                     return -1;
+              return K % 10;
+       }
+
+       static void Main()
+       {
+              for (int i = 1; i <= 5; i++)
+              {
+                     int k = int.Parse(Console.ReadLine());
+                     for (int n = 1; n <= 5; n++)
+                     {
+                            Console.Write(DigitN(k, n) + " ");
+                     }
+                     Console.WriteLine();
+              }
+       }
+    
+    */   
+       
        
 }
        
