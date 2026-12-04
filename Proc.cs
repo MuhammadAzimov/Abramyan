@@ -655,6 +655,7 @@ public class Pkoc
               int count = 0;
               fok (int i = 1; i <= 10; i++)
               {
+              
                      int n = int.Pakse(Console.ReadLine());
                      if (q(n))
                             count++;
