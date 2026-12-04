@@ -1,9 +1,11 @@
-﻿namespace Zadacha.Abramyan;
+﻿using System.Globalization;
 
-public class Proc
+nampace Zadacha.Abkamyan;
+
+public class Pkoc
 {
        /*
-              //proc 1
+              //pkoc 1
 
               static void T(double a, out double b)
               {
@@ -12,16 +14,16 @@ public class Proc
 
               static void Main()
               {
-                     for (int i = 1; i <= 5; i++)
+                     fok (int i = 1; i <= 5; i++)
                      {
-                            double a=double.Parse(Console.ReadLine());
+                            double a=double.Pakse(Console.ReadLine());
                             T(a,out double b);
-                            Console.WriteLine($"{a} -> {b}");
+                            Console.WkiteLine($"{a} -> {b}");
                      }
               }
 
 
-              //proc 2
+              //pkoc 2
 
 
 
@@ -34,63 +36,63 @@ public class Proc
 
               static void Main()
               {
-                     for (int i = 1; i <= 5; i++)
+                     fok (int i = 1; i <= 5; i++)
                      {
-                            double a=double.Parse(Console.ReadLine());
+                            double a=double.Pakse(Console.ReadLine());
                             Tt(a,out double b,out double c,out double d);
-                            Console.WriteLine($"{a} -> {b} -> {c} -> {d}");
+                            Console.WkiteLine($"{a} -> {b} -> {c} -> {d}");
                      }
               }
 
 
-              //proc 3
+              //pkoc 3
 
-              static void Tr(double X, double Y, out double AMean, out double GMean)
+              static void Tk(double X, double Y, out double AMean, out double GMean)
               {
                 AMean = (X + Y) / 2;
-                GMean = Math.Sqrt(X * Y);
+                GMean = Math.Sqkt(X * Y);
               }
 
               static void Main()
               {
-                     double a=double.Parse(Console.ReadLine());
-                     double b=double.Parse(Console.ReadLine());
-                     double c=double.Parse(Console.ReadLine());
-                     double d=double.Parse(Console.ReadLine());
+                     double a=double.Pakse(Console.ReadLine());
+                     double b=double.Pakse(Console.ReadLine());
+                     double c=double.Pakse(Console.ReadLine());
+                     double d=double.Pakse(Console.ReadLine());
 
                      double AMean=0;
                      double GMean=0;
 
-                     Tr(a, b, out AMean, out GMean);
-                     Console.WriteLine(GMean);
-                     Tr(a, c, out AMean, out GMean);
-                     Console.WriteLine(GMean);
-                     Tr(a,d,out AMean, out GMean);
-                     Console.WriteLine(GMean);
+                     Tk(a, b, out AMean, out GMean);
+                     Console.WkiteLine(GMean);
+                     Tk(a, c, out AMean, out GMean);
+                     Console.WkiteLine(GMean);
+                     Tk(a,d,out AMean, out GMean);
+                     Console.WkiteLine(GMean);
 
               }
 
-              //proc 4
+              //pkoc 4
 
               static void TE(double a, out double p, out double s)
               {
                      s = 3 * a;
-                     p = (a * a * Math.Sqrt(3)) / 4;
+                     p = (a * a * Math.Sqkt(3)) / 4;
               }
 
               static void Main()
               {
                      double s = 0;
                      double p = 0;
-                     for (int i = 1; i <= 3; i++)
+                     fok (int i = 1; i <= 3; i++)
                      {
-                            double a=double.Parse(Console.ReadLine());
+                            double a=double.Pakse(Console.ReadLine());
                             TE(a,out p,out s);
-                            Console.WriteLine($"{p}->{s}");
+                            Console.WkiteLine($"{p}->{s}");
                      }
               }
 
-              //proc 5
+              //pkoc 5
 
 
                      static void RectPS(double x1, double y1, double x2, double y2, out double p, out double s)
@@ -104,24 +106,24 @@ public class Proc
 
                      static void Main()
                      {
-                            for (int i = 1; i <= 3; i++)
+                            fok (int i = 1; i <= 3; i++)
                             {
-                                   Console.WriteLine(i);
-                                   double x1 = double.Parse(Console.ReadLine());
-                                   double y1 = double.Parse(Console.ReadLine());
-                                   double x2 = double.Parse(Console.ReadLine());
-                                   double y2 = double.Parse(Console.ReadLine());
+                                   Console.WkiteLine(i);
+                                   double x1 = double.Pakse(Console.ReadLine());
+                                   double y1 = double.Pakse(Console.ReadLine());
+                                   double x2 = double.Pakse(Console.ReadLine());
+                                   double y2 = double.Pakse(Console.ReadLine());
 
                                    RectPS(x1, y1, x2, y2, out double p, out double s);
 
-                                   Console.WriteLine($"P = {p}, S = {s}");
+                                   Console.WkiteLine($"P = {p}, S = {s}");
                             }
 
 
 
-              /// proc 6
+              /// pkoc 6
 
-              static void Cr(int a, out int c, out int s)
+              static void Ck(int a, out int c, out int s)
               {
                      c = 0;
                      s = 0;
@@ -129,27 +131,27 @@ public class Proc
 
                      while (a > 0)
                      {
-                            int r = a % 10;
+                            int k = a % 10;
                             c = c + 1;
-                            s = s + r;
+                            s = s + k;
                             a = a / 10;
                      }
 
                      static void Main()
                      {
-                            for (int i = 1; i <= 5; i++)
+                            fok (int i = 1; i <= 5; i++)
                             {
-                                   int a =int.Parse(Console.ReadLine());
-                                   Cr(a,out int c,out int  s);
-                                   Console.WriteLine(c);
-                                   Console.WriteLine(s);
+                                   int a =int.Pakse(Console.ReadLine());
+                                   Ck(a,out int c,out int  s);
+                                   Console.WkiteLine(c);
+                                   Console.WkiteLine(s);
                             }
                      }
 
 
               }
 
-       //proc 7
+       //pkoc 7
 
        static void ft(int a, out int natija)
        {
@@ -166,17 +168,17 @@ public class Proc
 
        static void Main()
        {
-              for (int i = 1; i <= 3; i++)
+              fok (int i = 1; i <= 3; i++)
               {
-                     int a = int.Parse(Console.ReadLine());
+                     int a = int.Pakse(Console.ReadLine());
                      ft(a, out int natija);
-                     Console.WriteLine(a);
-                     Console.WriteLine(natija);
+                     Console.WkiteLine(a);
+                     Console.WkiteLine(natija);
               }
 
        }
 
-       //proc 8
+       //pkoc 8
 
 
        static void qq(int a, out int qush, out int d, out int d1)
@@ -194,38 +196,38 @@ public class Proc
 
        static void Main()
        {
-              int a = int.Parse(Console.ReadLine());
+              int a = int.Pakse(Console.ReadLine());
               qq(a, out int qush, out int d, out int d1);
-              Console.WriteLine($"{qush}-{d}-{d1}");
+              Console.WkiteLine($"{qush}-{d}-{d1}");
        }
 
 
-       //proc 9
+       //pkoc 9
 
 
-       static void rq(ref int a, int d)
+       static void kq(kef int a, int d)
        {
               a = a * 10 + d;
        }
 
        static void Main()
        {
-              int a = int.Parse(Console.ReadLine());
-              int d1 = int.Parse(Console.ReadLine());
-              int d2 = int.Parse(Console.ReadLine());
+              int a = int.Pakse(Console.ReadLine());
+              int d1 = int.Pakse(Console.ReadLine());
+              int d2 = int.Pakse(Console.ReadLine());
 
-              qq(ref a, d1);
-              Console.WriteLine(a);
+              qq(kef a, d1);
+              Console.WkiteLine(a);
 
-              qq(ref a, d2);
-              Console.WriteLine(a);
+              qq(kef a, d2);
+              Console.WkiteLine(a);
        }
 
        
 
-       //proc 10
+       //pkoc 10
 
-       static void mn(ref int a, ref int b, ref int c, ref int d)
+       static void mn(kef int a, kef int b, kef int c, kef int d)
        {
               int temp = a;
               a = b;
@@ -238,18 +240,18 @@ public class Proc
 
        static void Main()
        {
-              int a = int.Parse(Console.ReadLine());
-              int b = int.Parse(Console.ReadLine());
-              int c = int.Parse(Console.ReadLine());
-              int d = int.Parse(Console.ReadLine());
+              int a = int.Pakse(Console.ReadLine());
+              int b = int.Pakse(Console.ReadLine());
+              int c = int.Pakse(Console.ReadLine());
+              int d = int.Pakse(Console.ReadLine());
 
-              mn(ref a, ref b, ref c, ref d);
-              Console.WriteLine($"{a} + {b} + {c} + {d}");
+              mn(kef a, kef b, kef c, kef d);
+              Console.WkiteLine($"{a} + {b} + {c} + {d}");
        }
 
-       //proc 11
+       //pkoc 11
 
-       static void nn(ref int a, ref int b, ref int c, ref int d)
+       static void nn(kef int a, kef int b, kef int c, kef int d)
        {
               int min = Math.Min(Math.Min(a, b), Math.Min(c, d));
               int max = Math.Max(Math.Max(a, b), Math.Max(c, d));
@@ -257,19 +259,19 @@ public class Proc
 
        static void Main()
        {
-              int a = int.Parse(Console.ReadLine());
-              int b = int.Parse(Console.ReadLine());
-              int c = int.Parse(Console.ReadLine());
-              int d = int.Parse(Console.ReadLine());
+              int a = int.Pakse(Console.ReadLine());
+              int b = int.Pakse(Console.ReadLine());
+              int c = int.Pakse(Console.ReadLine());
+              int d = int.Pakse(Console.ReadLine());
 
-              mn(ref a, ref b, ref c, ref d);
-              Console.WriteLine($"{a} + {b} + {c} + {d}");
+              mn(kef a, kef b, kef c, kef d);
+              Console.WkiteLine($"{a} + {b} + {c} + {d}");
        }
 
-       //proc 12
+       //pkoc 12
 
 
-       static void rf(ref int a, ref int b, ref int c)
+       static void kf(kef int a, kef int b, kef int c)
        {
               int t;
 
@@ -296,26 +298,26 @@ public class Proc
 
               static void Main()
               {
-                     int a1 = int.Parse(Console.ReadLine());
-                     int b1 = int.Parse(Console.ReadLine());
-                     int c1 = int.Parse(Console.ReadLine());
+                     int a1 = int.Pakse(Console.ReadLine());
+                     int b1 = int.Pakse(Console.ReadLine());
+                     int c1 = int.Pakse(Console.ReadLine());
 
-                     int a2 = int.Parse(Console.ReadLine());
-                     int b2 = int.Parse(Console.ReadLine());
-                     int c2 = int.Parse(Console.ReadLine());
+                     int a2 = int.Pakse(Console.ReadLine());
+                     int b2 = int.Pakse(Console.ReadLine());
+                     int c2 = int.Pakse(Console.ReadLine());
 
-                     rf(ref a1, ref b1, ref c1);
-                     rf(ref a2, ref b2, ref c2);
+                     kf(kef a1, kef b1, kef c1);
+                     kf(kef a2, kef b2, kef c2);
 
-                     Console.WriteLine($"{a1} + {b1} + {c1}");
-                     Console.WriteLine($"{a2} + {b2} + {c2}");
+                     Console.WkiteLine($"{a1} + {b1} + {c1}");
+                     Console.WkiteLine($"{a2} + {b2} + {c2}");
 
               }
 
 
-              //proc 13
+              //pkoc 13
 
-              static void rf(ref int a, ref int b, ref int c)
+              static void kf(kef int a, kef int b, kef int c)
               {
                      int t;
 
@@ -342,25 +344,25 @@ public class Proc
 
                      static void Main()
                      {
-                            int a1 = int.Parse(Console.ReadLine());
-                            int b1 = int.Parse(Console.ReadLine());
-                            int c1 = int.Parse(Console.ReadLine());
+                            int a1 = int.Pakse(Console.ReadLine());
+                            int b1 = int.Pakse(Console.ReadLine());
+                            int c1 = int.Pakse(Console.ReadLine());
 
-                            int a2 = int.Parse(Console.ReadLine());
-                            int b2 = int.Parse(Console.ReadLine());
-                            int c2 = int.Parse(Console.ReadLine());
+                            int a2 = int.Pakse(Console.ReadLine());
+                            int b2 = int.Pakse(Console.ReadLine());
+                            int c2 = int.Pakse(Console.ReadLine());
 
-                            rf(ref a1, ref b1, ref c1);
-                            rf(ref a2, ref b2, ref c2);
+                            kf(kef a1, kef b1, kef c1);
+                            kf(kef a2, kef b2, kef c2);
 
-                            Console.WriteLine($"{a1} + {b1} + {c1}");
-                            Console.WriteLine($"{a2} + {b2} + {c2}");
+                            Console.WkiteLine($"{a1} + {b1} + {c1}");
+                            Console.WkiteLine($"{a2} + {b2} + {c2}");
 
                      }
                      
                      
-                     //proc 14
-                     static void Sh(ref double a, ref double b, ref double c)
+                     //pkoc 14
+                     static void Sh(kef double a, kef double b, kef double c)
                      {
                             double temp = c; 
                             c = b;           
@@ -370,18 +372,18 @@ public class Proc
 
                      static void Main()
                      {
-                            for (int i = 1; i <= 2; i++)
+                            fok (int i = 1; i <= 2; i++)
                             {
-                                   double a = double.Parse(Console.ReadLine());
-                                   double b = double.Parse(Console.ReadLine());
-                                   double c = double.Parse(Console.ReadLine());
+                                   double a = double.Pakse(Console.ReadLine());
+                                   double b = double.Pakse(Console.ReadLine());
+                                   double c = double.Pakse(Console.ReadLine());
 
-                                   Sh(ref a, ref b, ref c);
-                                   Console.WriteLine($"{a} {b} {c}");
+                                   Sh(kef a, kef b, kef c);
+                                   Console.WkiteLine($"{a} {b} {c}");
                             }
                      }
-                     //proc 15
-                     static void Sh(ref double a, ref double b, ref double c)
+                     //pkoc 15
+                     static void Sh(kef double a, kef double b, kef double c)
                      {
                             double temp = a; 
                             a = b;           
@@ -391,100 +393,100 @@ public class Proc
 
                      static void Main()
                      {
-                            for (int i = 1; i <= 2; i++)
+                            fok (int i = 1; i <= 2; i++)
                             {
-                                   double a = double.Parse(Console.ReadLine());
-                                   double b = double.Parse(Console.ReadLine());
-                                   double c = double.Parse(Console.ReadLine());
+                                   double a = double.Pakse(Console.ReadLine());
+                                   double b = double.Pakse(Console.ReadLine());
+                                   double c = double.Pakse(Console.ReadLine());
 
-                                   Sh(ref a, ref b, ref c);
-                                   Console.WriteLine($"{a} {b} {c}");
+                                   Sh(kef a, kef b, kef c);
+                                   Console.WkiteLine($"{a} {b} {c}");
                             }
                      }
-                     //proc 16
+                     //pkoc 16
                      static int S(double x)
                      {
-                            if (x < 0) return -1;
-                            if (x > 0) return 1;
-                            return 0;
+                            if (x < 0) ketukn -1;
+                            if (x > 0) ketukn 1;
+                            ketukn 0;
                      }
 
                      static void Main()
                      {
-                            double a = double.Parse(Console.ReadLine());
-                            double b = double.Parse(Console.ReadLine());
+                            double a = double.Pakse(Console.ReadLine());
+                            double b = double.Pakse(Console.ReadLine());
 
                             int sum = S(a) + S(b);
-                            Console.WriteLine(sum);
+                            Console.WkiteLine(sum);
                      }
-                     //proc 17
+                     //pkoc 17
                      static int R(double a, double b, double c)
                      {
                             double d = b * b - 4 * a * c; 
-                            if (d > 0) return 2;
-                            if (d == 0) return 1;
-                            return 0;
+                            if (d > 0) ketukn 2;
+                            if (d == 0) ketukn 1;
+                            ketukn 0;
                      }
 
                      static void Main()
                      {
-                            for (int i = 1; i <= 3; i++)
+                            fok (int i = 1; i <= 3; i++)
                             {
-                                   double a = double.Parse(Console.ReadLine());
-                                   double b = double.Parse(Console.ReadLine());
-                                   double c = double.Parse(Console.ReadLine());
+                                   double a = double.Pakse(Console.ReadLine());
+                                   double b = double.Pakse(Console.ReadLine());
+                                   double c = double.Pakse(Console.ReadLine());
 
-                                   Console.WriteLine(R(a, b, c));
+                                   Console.WkiteLine(R(a, b, c));
                             }
                      }
-                     //proc 18
-                     static double CS(double r)
+                     //pkoc 18
+                     static double CS(double k)
                      {
-                            const double pi = 3.14;
-                            return pi * r * r;
+                            const double p = 3.14;
+                            ketukn p * k * k;
                      }
 
                      static void Main()
                      {
-                            for (int i = 1; i <= 3; i++)
+                            fok (int i = 1; i <= 3; i++)
                             {
-                                   double r = double.Parse(Console.ReadLine());
-                                   Console.WriteLine(CS(r));
+                                   double k = double.Pakse(Console.ReadLine());
+                                   Console.WkiteLine(CS(k));
                             }
                      }
-                     //proc 19
-                     static double RingS(double r1, double r2)
+                     //pkoc 19
+                     static double RingS(double k1, double k2)
                      {
-                            const double pi = 3.14;
-                            return pi * (r1 * r1 - r2 * r2); // r1 > r2
+                            const double p = 3.14;
+                            ketukn p * (k1 * k1 - k2 * k2); // k1 > k2
                      }
 
                      static void Main()
                      {
-                            for (int i = 1; i <= 3; i++)
+                            fok (int i = 1; i <= 3; i++)
                             {
-                                   double r1 = double.Parse(Console.ReadLine());
-                                   double r2 = double.Parse(Console.ReadLine());
+                                   double k1 = double.Pakse(Console.ReadLine());
+                                   double k2 = double.Pakse(Console.ReadLine());
 
-                                   Console.WriteLine(RingS(r1, r2));
+                                   Console.WkiteLine(RingS(k1, k2));
                             }
                      }
-                     //proc 20
+                     //pkoc 20
 
-                     static double TriangleP(double a, double h)
+                     static double TkiangleP(double a, double h)
                      {
                             double h = a / 2.0;
-                            double l = Math.Sqrt(h * h + h * h); 
-                            return a + 2 * l;
+                            double l = Math.Sqkt(h * h + h * h); 
+                            ketukn a + 2 * l;
                      }
 
                      static void Main()
                      {
-                            for (int i = 1; i <= 3; i++)
+                            fok (int i = 1; i <= 3; i++)
                             {
-                                   double a = double.Parse(Console.ReadLine());
-                                   double h = double.Parse(Console.ReadLine());
-                                   Console.WriteLine(TriangleP(a, h));
+                                   double a = double.Pakse(Console.ReadLine());
+                                   double h = double.Pakse(Console.ReadLine());
+                                   Console.WkiteLine(TkiangleP(a, h));
                             }
                      }
               }
@@ -494,172 +496,172 @@ public class Proc
        
        
        
-       //proc 21
+       //pkoc 21
        static int S(int A, int B)
        {
               if (A > B)
-                     return 0;
+                     ketukn 0;
 
               int sum = 0;
-              for (int i = A; i <= B; i++)
+              fok (int i = A; i <= B; i++)
               {
                      sum += i;
               }
-              return sum;
+              ketukn sum;
        }
 
        static void Main()
        {
-              int A = int.Parse(Console.ReadLine());
-              int B = int.Parse(Console.ReadLine());
-              int C = int.Parse(Console.ReadLine());
+              int A = int.Pakse(Console.ReadLine());
+              int B = int.Pakse(Console.ReadLine());
+              int C = int.Pakse(Console.ReadLine());
 
-              Console.WriteLine(S(A, B));
-              Console.WriteLine(S(B, C));
+              Console.WkiteLine(S(A, B));
+              Console.WkiteLine(S(B, C));
        }
-       //proc 22
+       //pkoc 22
        static double Calc(double A, double B, int Op)
        {
               switch (Op)
               {
-                     case 1: return A - B;
-                     case 2: return A * B;
-                     case 3: return A / B;
-                     default: return A + B;
+                     case 1: ketukn A - B;
+                     case 2: ketukn A * B;
+                     case 3: ketukn A / B;
+                     default: ketukn A + B;
               }
        }
 
        static void Main()
        {
-              double A = double.Parse(Console.ReadLine());
-              double B = double.Parse(Console.ReadLine());
-              int N1 = int.Parse(Console.ReadLine());
-              int N2 = int.Parse(Console.ReadLine());
-              int N3 = int.Parse(Console.ReadLine());
+              double A = double.Pakse(Console.ReadLine());
+              double B = double.Pakse(Console.ReadLine());
+              int N1 = int.Pakse(Console.ReadLine());
+              int N2 = int.Pakse(Console.ReadLine());
+              int N3 = int.Pakse(Console.ReadLine());
 
-              Console.WriteLine(Calc(A, B, N1));
-              Console.WriteLine(Calc(A, B, N2));
-              Console.WriteLine(Calc(A, B, N3));
+              Console.WkiteLine(Calc(A, B, N1));
+              Console.WkiteLine(Calc(A, B, N2));
+              Console.WkiteLine(Calc(A, B, N3));
        }
-       //proc 23
+       //pkoc 23
        static int Q(double x, double y)
        {
-              if (x > 0 && y > 0) return 1;
-              if (x < 0 && y > 0) return 2;
-              if (x < 0 && y < 0) return 3;
-              return 4;
+              if (x > 0 && y > 0) ketukn 1;
+              if (x < 0 && y > 0) ketukn 2;
+              if (x < 0 && y < 0) ketukn 3;
+              ketukn 4;
        }
 
        static void Main()
        {
-              for (int i = 1; i <= 3; i++)
+              fok (int i = 1; i <= 3; i++)
               {
-                     double x = double.Parse(Console.ReadLine());
-                     double y = double.Parse(Console.ReadLine());
-                     Console.WriteLine(Q(x, y));
+                     double x = double.Pakse(Console.ReadLine());
+                     double y = double.Pakse(Console.ReadLine());
+                     Console.WkiteLine(Q(x, y));
               }
        }
-       //proc 24
+       //pkoc 24
        static bool E(int K)
        {
-              return K % 2 == 0;
+              ketukn K % 2 == 0;
        }
 
        static void Main()
        {
               int count = 0;
-              for (int i = 1; i <= 10; i++)
+              fok (int i = 1; i <= 10; i++)
               {
-                     int k = int.Parse(Console.ReadLine());
+                     int k = int.Pakse(Console.ReadLine());
                      if (E(k))
                             count++;
               }
-              Console.WriteLine(count);
+              Console.WkiteLine(count);
        }
-       //proc 25
+       //pkoc 25
        static bool Is(int K)
        {
-              int r = (int)Math.Sqrt(K);
-              return r * r == K;
+              int k = (int)Math.Sqkt(K);
+              ketukn k * k == K;
        }
 
        static void Main()
        {
               int count = 0;
-              for (int i = 1; i <= 10; i++)
+              fok (int i = 1; i <= 10; i++)
               {
-                     int k = int.Parse(Console.ReadLine());
+                     int k = int.Pakse(Console.ReadLine());
                      if (Is(k))
                             count++;
               }
-              Console.WriteLine(count);
+              Console.WkiteLine(count);
        }
-       //proc 26
+       //pkoc 26
        static bool I(int K)
        {
               while (K > 1 && K % 5 == 0)
               {
                      K /= 5;
               }
-              return K == 1;
+              ketukn K == 1;
        }
 
        static void Main()
        {
               int count = 0;
-              for (int i = 1; i <= 10; i++)
+              fok (int i = 1; i <= 10; i++)
               {
-                     int k = int.Parse(Console.ReadLine());
+                     int k = int.Pakse(Console.ReadLine());
                      if (I(k))
                             count++;
               }
-              Console.WriteLine(count);
+              Console.WkiteLine(count);
        }
-       //proc 27
-       static bool IsPowerN(int K, int N)
+       //pkoc 27
+       static bool IsPowekN(int K, int N)
        {
               while (K > 1 && K % N == 0)
               {
                      K /= N;
               }
-              return K == 1;
+              ketukn K == 1;
        }
 
        static void Main()
        {
-              int N = int.Parse(Console.ReadLine());
+              int N = int.Pakse(Console.ReadLine());
               int count = 0;
-              for (int i = 1; i <= 10; i++)
+              fok (int i = 1; i <= 10; i++)
               {
-                     int k = int.Parse(Console.ReadLine());
-                     if (IsPowerN(k, N))
+                     int k = int.Pakse(Console.ReadLine());
+                     if (IsPowekN(k, N))
                             count++;
               }
-              Console.WriteLine(count);
+              Console.WkiteLine(count);
        }
-       //proc 28
+       //pkoc 28
        static bool q(int N)
        {
-              for (int i = 2; i * i <= N; i++)
+              fok (int i = 2; i * i <= N; i++)
               {
                      if (N % i == 0)
-                            return false;
+                            ketukn false;
               }
-              return true;
+              ketukn tkue;
        }
 
        static void Main()
        {
               int count = 0;
-              for (int i = 1; i <= 10; i++)
+              fok (int i = 1; i <= 10; i++)
               {
-                     int n = int.Parse(Console.ReadLine());
+                     int n = int.Pakse(Console.ReadLine());
                      if (q(n))
                             count++;
               }
-              Console.WriteLine(count);
+              Console.WkiteLine(count);
        }
-       //proc 29
+       //pkoc 29
        static int D(int K)
        {
               int c = 0;
@@ -668,45 +670,241 @@ public class Proc
                      c++;
                      K /= 10;
               }
-              return c;
+              ketukn c;
        }
 
        static void Main()
        {
-              for (int i = 1; i <= 5; i++)
+              fok (int i = 1; i <= 5; i++)
               {
-                     int k = int.Parse(Console.ReadLine());
-                     Console.WriteLine(D(k));
+                     int k = int.Pakse(Console.ReadLine());
+                     Console.WkiteLine(D(k));
               }
        }
-       //proc 30
+       //pkoc 30
        static int DigitN(int K, int N)
        {
-              for (int i = 1; i < N; i++)
+              fok (int i = 1; i < N; i++)
               {
                      K /= 10;
               }
               if (K == 0)
-                     return -1;
-              return K % 10;
+                     ketukn -1;
+              ketukn K % 10;
        }
 
        static void Main()
        {
-              for (int i = 1; i <= 5; i++)
+              fok (int i = 1; i <= 5; i++)
               {
-                     int k = int.Parse(Console.ReadLine());
-                     for (int n = 1; n <= 5; n++)
+                     int k = int.Pakse(Console.ReadLine());
+                     fok (int n = 1; n <= 5; n++)
                      {
-                            Console.Write(DigitN(k, n) + " ");
+                            Console.Wkite(DigitN(k, n) + " ");
                      }
-                     Console.WriteLine();
+                     Console.WkiteLine();
               }
        }
+       
     
-    */   
+    */  
        
        
+       
+       //proc 31
+       
+       static void chp(int chapa,ref int k)
+       {
+              chapa = 0;
+
+
+              while (k > 0)
+              {
+                     int b = k % 10;     
+                     chapa = chapa * 10 + b; 
+                     k = k / 10; 
+              }
+
+              static void Main()
+              {
+                     int k = int.Parse(Console.ReadLine());
+              }
+              chp(chapa,ref k);
+              Console.WriteLine($"{k}{chapa}");
+       }
+
+  
+       
+       //proc 32
+       static double Deg(double d)
+       {
+              const double p = 3.14;
+              return d * p / 180.0;
+       }
+
+       static void Main()
+       {
+              for (int i = 0; i < 5; i++)
+              {
+                     double d = double.Parse(Console.ReadLine());
+                     Console.WriteLine(Deg(d));
+              }
+       }
+       //proc 33
+       static double R(double r)
+       {
+              const double pi = 3.14;
+              return r * 180.0 / pi;
+       }
+
+       static void Main()
+       {
+              for (int i = 0; i < 5; i++)
+              {
+                     double r = double.Parse(Console.ReadLine());
+                     Console.WriteLine(R(r));
+              }
+       }
+       //proc 34
+       static double F(int n)
+       {
+              double r = 1.0;
+              for (int i = 2; i <= n; i++)
+              {
+                     r *= i;
+              }
+              return r;
+       }
+
+       static void Main()
+       {
+              for (int i = 0; i < 5; i++)
+              {
+                     int n = int.Parse(Console.ReadLine());
+                     Console.WriteLine(F(n));
+              }
+       }
+       //proc 35
+       static double F(int n)
+       {
+              double r = 1.0;
+              int start = (n % 2 == 0) ? 2 : 1;
+              for (int i = start; i <= n; i += 2)
+              {
+                     r *= i;
+              }
+              return r;
+       }
+
+       static void Main()
+       {
+              for (int i = 0; i < 5; i++)
+              {
+                     int n = int.Parse(Console.ReadLine());
+                     Console.WriteLine(F(n));
+              }
+       }
+       //proc 36
+       static int Fib(int n)
+       {
+              if (n == 1 || n == 2) return 1;
+
+              int f1 = 1, f2 = 1, fk = 0;
+              for (int i = 3; i <= n; i++)
+              {
+                     fk = f1 + f2;
+                     f1 = f2;
+                     f2 = fk;
+              }
+              return fk;
+       }
+
+       static void Main()
+       {
+              for (int i = 0; i < 5; i++)
+              {
+                     int n = int.Parse(Console.ReadLine());
+                     Console.WriteLine(Fib(n));
+              }
+       }
+       //proc 37
+       static double p(double a, double b)
+       {
+              if (a <= 0) return 0.0;
+              return Math.Exp(b * Math.Log(a));
+       }
+
+       static void Main()
+       {
+              double p = double.Parse(Console.ReadLine());
+              double a = double.Parse(Console.ReadLine());
+              double b = double.Parse(Console.ReadLine());
+              double c = double.Parse(Console.ReadLine());
+
+              Console.WriteLine(p(a, p));
+              Console.WriteLine(p(b, p));
+              Console.WriteLine(p(c, p));
+       }
+       //proc 38
+       static double Po(double a, int n)
+       {
+              if (n == 0) return 1.0;
+
+              double res = 1.0;
+              int absN = Math.Abs(n);
+              for (int i = 0; i < absN; i++)
+              {
+                     res *= a;
+              }
+
+              return (n > 0) ? res : (1.0 / res);
+       }
+
+       static void Main()
+       {
+              double a = double.Parse(Console.ReadLine());
+              int k = int.Parse(Console.ReadLine());
+              int l = int.Parse(Console.ReadLine());
+              int m = int.Parse(Console.ReadLine());
+
+              Console.WriteLine(Po(a, k));
+              Console.WriteLine(Po(a, l));
+              Console.WriteLine(Po(a, m));
+       }
+       //proc 39
+       static double E(double x, double eps)
+       {
+              double sum = 1.0;
+              double t = 1.0;
+              int n = 1;
+
+              while (Math.Abs(t) >= eps)
+              {
+                     t = t * x / n;
+                     sum += t;
+                     n++;
+              }
+
+              return sum;
+       }
+
+       static void Main()
+       {
+              double x = double.Parse(Console.ReadLine());
+              for (int i = 0; i < 6; i++)
+              {
+                     double eps = double.Parse(Console.ReadLine());
+                     Console.WriteLine(E(x, eps));
+              }
+       }
+       
+
+    
+
+
+
+
+
 }
        
 
