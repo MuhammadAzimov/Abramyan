@@ -1270,6 +1270,9 @@ public class Pkoc
                                    N(ref d, ref m, ref y);
                                    Console.WriteLine($"{d}.{m}.{y}");
                             }
+  
+  
+  
     
 */
 
