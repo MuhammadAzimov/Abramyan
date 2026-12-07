@@ -1,8 +1,8 @@
 ﻿using System.Globalization;
 
-nampace Zadacha.Abkamyan;
 
-public class Pkoc
+
+public class Proc
 {
        /*
               //pkoc 1
@@ -708,7 +708,7 @@ public class Pkoc
        }
        
     
-    */  
+    
        
        
        
@@ -900,8 +900,378 @@ public class Pkoc
        }
        
 
-    
+       
+       
+       
+       //proc 40
+       static double Exp1(double x, double eps)
+       {
+              double sum = 1.0;
+              double term = 1.0;
+              int n = 1;
 
+              while (true)
+              {
+                     term = term * x / n;
+                     if (Math.Abs(term) < eps)
+                            break;
+                     sum += term;
+                     n++;
+              }
+              return sum;
+       }
+
+
+       double x = double.Parse(Console.ReadLine());
+              for (int i = 0; i < 6; i++)
+       {
+              double eps = double.Parse(Console.ReadLine());
+              Console.WriteLine(Exp1(x, eps));
+       }
+       
+       //proc 41
+       static double Sin1(double x, double eps)
+       {
+              double sum = x;
+              double term = x;
+              int n = 1;
+
+              while (true)
+              {
+                     term = -term * x * x / ((2 * n) * (2 * n + 1));
+                     if (Math.Abs(term) < eps)
+                            break;
+                     sum += term;
+                     n++;
+              }
+              return sum;
+       }
+
+
+       double x = double.Parse(Console.ReadLine());
+              for (int i = 0; i < 6; i++)
+       {
+              double eps = double.Parse(Console.ReadLine());
+              Console.WriteLine(Sin1(x, eps));
+       }
+       //proc 42
+       static double Cos1(double x, double eps)
+       {
+              double sum = 1.0;
+              double term = 1.0;
+              int n = 1;
+
+              while (true)
+              {
+                     term = -term * x * x / ((2 * n - 1) * (2 * n));
+                     if (Math.Abs(term) < eps)
+                            break;
+                     sum += term;
+                     n++;
+              }
+              return sum;
+       }
+
+       double x = double.Parse(Console.ReadLine());
+              for (int i = 0; i < 6; i++)
+       {
+              double eps = double.Parse(Console.ReadLine());
+              Console.WriteLine(Cos1(x, eps));
+       }
+       //pro 43
+       static double Ln1(double x, double eps)
+       {
+              double sum = x;
+              double power = x; // (-1)^n * x^(n+1)
+              int n = 1;
+
+              while (true)
+              {
+                     power = -power * x;
+                     double term = power / (n + 1);
+                     if (Math.Abs(term) < eps)
+                            break;
+                     sum += term;
+                     n++;
+              }
+              return sum;
+       }
+
+
+       double x = double.Parse(Console.ReadLine());
+              for (int i = 0; i < 6; i++)
+       {
+              double eps = double.Parse(Console.ReadLine());
+              Console.WriteLine(Ln1(x, eps));
+       }
+       //proc 44
+       static double Atan1(double x, double eps)
+       {
+              double sum = x;
+              double power = x; // (-1)^n * x^(2n+1)
+              int n = 1;
+
+              while (true)
+              {
+                     power = -power * x * x;
+                     double term = power / (2 * n + 1);
+                     if (Math.Abs(term) < eps)
+                            break;
+                     sum += term;
+                     n++;
+              }
+              return sum;
+       }
+
+       double x = double.Parse(Console.ReadLine());
+              for (int i = 0; i < 6; i++)
+       {
+              double eps = double.Parse(Console.ReadLine());
+              Console.WriteLine(Atan1(x, eps));
+       }
+       //proc 45
+       static double Power4(double x, double a, double eps)
+       {
+              double sum = 1.0;
+              double term = 1.0;
+              int n = 1;
+
+              while (true)
+              {
+                     term = term * (a - n + 1) * x / n;
+                     if (Math.Abs(term) < eps)
+                            break;
+                     sum += term;
+                     n++;
+              }
+              return sum;
+       }
+
+
+       double x = double.Parse(Console.ReadLine());
+       double a = double.Parse(Console.ReadLine());
+              for (int i = 0; i < 6; i++)
+       {
+              double eps = double.Parse(Console.ReadLine());
+              Console.WriteLine(Power4(x, a, eps));
+       }
+       //proc 46
+       static int GCD2(int a, int b)
+       {
+              while (b != 0)
+              {
+                     int temp = b;
+                     b = a % b;
+                     a = temp;
+              }
+              return a;
+       }
+
+
+       int A = int.Parse(Console.ReadLine());
+       int B = int.Parse(Console.ReadLine());
+       int C = int.Parse(Console.ReadLine());
+       int D = int.Parse(Console.ReadLine());
+
+       Console.WriteLine(GCD2(A, B));
+       Console.WriteLine(GCD2(A, C));
+       Console.WriteLine(GCD2(A, D));
+       //proc 47
+       static int GCD2(int a, int b)
+       {
+              a = Math.Abs(a);
+              b = Math.Abs(b);
+              while (b != 0)
+              {
+                     int temp = b;
+                     b = a % b;
+                     a = temp;
+              }
+              return a;
+       }
+
+       static void Frac1(int a, int b, out int p, out int q)
+       {
+              int gcd = GCD2(a, b);
+              p = a / gcd;
+              q = b / gcd;
+              if (q < 0)
+              {
+                     p = -p;
+                     q = -q;
+              }
+       }
+
+       int a = int.Parse(Console.ReadLine());
+       int b = int.Parse(Console.ReadLine());
+       int c = int.Parse(Console.ReadLine());
+       int d = int.Parse(Console.ReadLine());
+       int e = int.Parse(Console.ReadLine());
+       int f = int.Parse(Console.ReadLine());
+       int g = int.Parse(Console.ReadLine());
+       int h = int.Parse(Console.ReadLine());
+
+       Frac1(a * d + c * b, b * d, out int p1, out int q1);
+       Console.WriteLine($"{p1} / {q1}");
+
+       Frac1(a * f + e * b, b * f, out int p2, out int q2);
+       Console.WriteLine($"{p2} / {q2}");
+
+       Frac1(a * h + g * b, b * h, out int p3, out int q3);
+       Console.WriteLine($"{p3} / {q3}");
+       //proc 48
+       static int GCD2(int a, int b)
+       {
+              while (b != 0)
+              {
+                     int temp = b;
+                     b = a % b;
+                     a = temp;
+              }
+              return a;
+       }
+
+       static int LCM2(int a, int b)
+       {
+              return a * (b / GCD2(a, b));
+       }
+
+
+       int A = int.Parse(Console.ReadLine());
+       int B = int.Parse(Console.ReadLine());
+       int C = int.Parse(Console.ReadLine());
+       int D = int.Parse(Console.ReadLine());
+
+       Console.WriteLine(LCM2(A, B));
+       Console.WriteLine(LCM2(A, C));
+       Console.WriteLine(LCM2(A, D));
+       //proc 49
+       static int GCD2(int a, int b)
+       {
+              while (b != 0)
+              {
+                     int temp = b;
+                     b = a % b;
+                     a = temp;
+              }
+              return a;
+       }
+
+       static int GCD3(int a, int b, int c)
+       {
+              return GCD2(GCD2(a, b), c);
+       }
+
+
+       int A = int.Parse(Console.ReadLine());
+       int B = int.Parse(Console.ReadLine());
+       int C = int.Parse(Console.ReadLine());
+       int D = int.Parse(Console.ReadLine());
+
+       Console.WriteLine(GCD3(A, B, C));
+       Console.WriteLine(GCD3(A, C, D));
+       Console.WriteLine(GCD3(B, C, D));
+       //proc 50
+       static void Time(int t, out int h, out int m, out int s)
+       {
+              h = t / 3600;
+              m = (t % 3600) / 60;
+              s = t % 60;
+       }
+
+
+       for (int i = 0; i < 5; i++)
+       {
+              int t = int.Parse(Console.ReadLine());
+              Time(t, out int h, out int m, out int s);
+              Console.WriteLine($"{h} {m}  {s} );
+       }
+              
+              
+       
+       //proc 51
+       
+       static void I(ref int H, ref int M, ref int S, int T)
+       {
+              int t = H * 3600 + M * 60 + S + T;
+              H = t / 3600;
+              M = (t % 3600) / 60;
+              S = t % 60;
+       }
+
+       int h = int.Parse(Console.ReadLine());
+       int m = int.Parse(Console.ReadLine());
+       int s = int.Parse(Console.ReadLine());
+       int t = int.Parse(Console.ReadLine());
+
+       I(ref h, ref m, ref s, t);
+       Console.WriteLine($"{h} : {m} : {s}");
+              
+              //proc  52
+              
+              static bool Is(int Y)
+              {
+                     return (Y % 4 == 0 && Y % 100 != 0) || (Y % 400 == 0);
+              }
+
+              for (int i = 0; i < 5; i++)
+              {
+                     int y = int.Parse(Console.ReadLine());
+                     Console.WriteLine(Is(y));
+              }
+                     
+                     //proc 54
+                     static void P(ref int D, ref int M, ref int Y)
+                     {
+                            D--;
+                            if (D == 0)
+                            {
+                                   M--;
+                                   if (M == 0)
+                                   {
+                                          M = 12;
+                                          Y--;
+                                   }
+                                   D = MonthDays(M, Y);
+                            }
+                     }
+
+                     for (int i = 0; i < 3; i++)
+                     {
+                            int d = int.Parse(Console.ReadLine());
+                            int m = int.Parse(Console.ReadLine());
+                            int y = int.Parse(Console.ReadLine());
+                            P(ref d, ref m, ref y);
+                            Console.WriteLine($"{d}.{m}.{y}");
+                     }
+                            
+                            //proc 55
+                            
+                            static void N(ref int D, ref int M, ref int Y)
+                            {
+                                   D++;
+                                   if (D > MonthDays(M, Y))
+                                   {
+                                          D = 1;
+                                          M++;
+                                          if (M > 12)
+                                          {
+                                                 M = 1;
+                                                 Y++;
+                                          }
+                                   }
+                            }
+
+                            for (int i = 0; i < 3; i++)
+                            {
+                                   int d = int.Parse(Console.ReadLine());
+                                   int m = int.Parse(Console.ReadLine());
+                                   int y = int.Parse(Console.ReadLine());
+                                   N(ref d, ref m, ref y);
+                                   Console.WriteLine($"{d}.{m}.{y}");
+                            }
+    
+*/
 
 
 
