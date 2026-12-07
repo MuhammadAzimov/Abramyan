@@ -1,8 +1,8 @@
-﻿using System.Globalization;
+﻿
 
+namespace Zadacha.Abramyan;
 
-
-public class Proc
+public class Pkoc
 {
        /*
               //pkoc 1
