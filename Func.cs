@@ -239,5 +239,6 @@ public class Func
 
         Console.WriteLine($" {squareCount}");
     }
+    
     */
 }
