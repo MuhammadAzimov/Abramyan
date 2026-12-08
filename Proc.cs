@@ -1265,12 +1265,12 @@ public class Pkoc
                             for (int i = 0; i < 3; i++)
                             {
                                    int d = int.Parse(Console.ReadLine());
+ 
                                    int m = int.Parse(Console.ReadLine());
                                    int y = int.Parse(Console.ReadLine());
                                    N(ref d, ref m, ref y);
                                    Console.WriteLine($"{d}.{m}.{y}");
                             }
-  
   
   
     
