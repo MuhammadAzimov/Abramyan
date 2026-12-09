@@ -240,5 +240,210 @@ public class Func
         Console.WriteLine($" {squareCount}");
     }
     
-    */
+    
+    
+    
+    //func 11
+    static bool IsPower5(int k)
+    {
+        if (k <= 0) return false;
+        while (k > 1 && k % 5 == 0)
+        {
+            k /= 5;
+        }
+        return k == 1;
+    }
+
+    static void Main()
+    {
+        int count = 0;
+        for (int i = 0; i < 10; i++)
+        {
+            int k = int.Parse(Console.ReadLine()!);
+            if (IsPower5(k))
+            {
+                count++;
+            }
+        }
+        Console.WriteLine(count);
+    }
+    //func 12
+    static bool IsPowerN(int k, int n)
+    {
+        if (k <= 0 || n <= 1) return false;
+        while (k > 1 && k % n == 0)
+        {
+            k /= n;
+        }
+        return k == 1;
+    }
+
+    static void Main()
+    {
+        int n = int.Parse(Console.ReadLine()!);
+        int count = 0;
+
+        for (int i = 0; i < 10; i++)
+        {
+            int k = int.Parse(Console.ReadLine()!);
+            if (IsPowerN(k, n))
+            {
+                count++;
+            }
+        }
+        Console.WriteLine(count);
+    }
+    //func 13
+    static bool IsPrime(int n)
+    {
+        if (n <= 1) return false;
+        for (int i = 2; i * i <= n; i++)
+        {
+            if (n % i == 0)
+            {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    static void Main()
+    {
+        int count = 0;
+        for (int i = 0; i < 10; i++)
+        {
+            int n = int.Parse(Console.ReadLine()!);
+            if (IsPrime(n))
+            {
+                count++;
+            }
+        }
+        Console.WriteLine(count);
+    }
+    //func 14
+    static int DigitCount(int k)
+    {
+        int count = 0;
+        while (k > 0)
+        {
+            k /= 10;
+            count++;
+        }
+        return count;
+    }
+
+    static void Main()
+    {
+        for (int i = 0; i < 5; i++)
+        {
+            int k = int.Parse(Console.ReadLine()!);
+            Console.WriteLine(DigitCount(k));
+        }
+    }
+    //func 15
+    static int DigitN(int k, int n)
+    {
+        for (int i = 1; i < n; i++)
+        {
+            k /= 10;
+        }
+        if (k == 0) return -1;
+        return k % 10;
+    }
+
+    static void Main()
+    {
+        for (int i = 0; i < 5; i++)
+        {
+            int k = int.Parse(Console.ReadLine()!);
+            for (int pos = 1; pos <= 5; pos++)
+            {
+                Console.Write(DigitN(k, pos) + " ");
+            }
+            Console.WriteLine();
+        }
+    }
+    //func 16
+    static bool IsPalindrome(int k)
+    {
+        int original = k;
+        int reversed = 0;
+
+        while (k > 0)
+        {
+            reversed = reversed * 10 + (k % 10);
+            k /= 10;
+        }
+        return original == reversed;
+    }
+
+    static void Main()
+    {
+        int count = 0;
+        for (int i = 0; i < 10; i++)
+        {
+            int k = int.Parse(Console.ReadLine()!);
+            if (IsPalindrome(k))
+            {
+                count++;
+            }
+        }
+        Console.WriteLine(count);
+    }
+    // func 17
+    
+    //func 18
+    
+    //func 19
+    static double Fact(int n)
+    {
+        double res = 1.0;
+        for (int i = 2; i <= n; i++)
+        {
+            res *= i;
+        }
+        return res;
+    }
+
+    static void Main()
+    {
+        for (int i = 0; i < 5; i++)
+        {
+            int n = int.Parse(Console.ReadLine()!);
+            Console.WriteLine(Fact(n));
+        }
+    }
+    //func 20
+    static double Fact2(int n)
+    {
+        double res = 1.0;
+        for (int i = n; i >= 1; i -= 2)
+        {
+            res *= i;
+        }
+        return res;
+    }
+
+    static void Main()
+    {
+        for (int i = 0; i < 5; i++)
+        {
+            int n = int.Parse(Console.ReadLine()!);
+            Console.WriteLine(Fact2(n));
+        }
+    }
+       */  
+    }
+    
+    
+    
+
+
+
+
+
+
+
+
+
 }
