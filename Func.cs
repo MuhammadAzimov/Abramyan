@@ -1,4 +1,7 @@
-﻿namespace Zadacha.Abramyan;
+﻿using System.ComponentModel.DataAnnotations.Schema;
+using System.Security.Cryptography;
+
+namespace Zadacha.Abramyan;
 
 public class Func
 {/*
@@ -183,7 +186,7 @@ public class Func
     static void Main()
     {
         for (int i = 1; i <= 3; i++)
-        {
+        {0--
         
             double x = double.Parse(Console.ReadLine());
         
@@ -432,7 +435,236 @@ public class Func
             Console.WriteLine(Fact2(n));
         }
     }
-       */  
+     
+    
+    //finc 21
+
+    static void Fib(int n)
+    {
+        if (n == 1 || n == 2)
+        {
+            Console.WriteLine(1 );
+        }
+       int f1 = 1;
+       int f2 = 2;
+       int fk = 0;
+       for (int i = 0; i <= n; i++)
+       {
+           fk = f1 + f2;
+           f1 = f2;
+           f2 = fk;
+       }
+
+       Console.WriteLine(fk);
+    }
+
+    static void Main()
+    {
+        for(int i=1;i<=5;i++)
+        {
+            int n = int.Parse(Console.ReadLine());
+            int t = Fib(n);
+            Console.WriteLine(t);
+
+        }
+    
+    }
+    
+    //func 22
+
+    static int  kub(int a)
+    {
+        int r = a * a * a;
+        return r;
+        
+    }
+
+    static void Main()
+    {
+        int a=int.Parse(Console.ReadLine());
+        kub(int a);
+        Console.WriteLine(kub);
+    }
+    
+    //func 23
+    static double   cub(double a, out double p2, out double p3, out double p4)
+    {
+        p2 = a * a;
+        p3 = p2 * a;
+        p4 = p3 * a;
+     
+        
+    }
+
+    static void Main()
+    {
+        int a=int.Parse(Console.ReadLine());
+        cub(double a, out double p2, out double p3, out double p4);
+        Console.WriteLine(cub);
+    }
+    
+    //func 24
+
+    static void Mean(double x, double y, out double aMean, out double gMean)
+    {
+        aMean = (x + y) / 2.0;
+        gMean = Math.Sqrt(x * y);
+    }
+
+    static void Main()
+    {
+        double a = double.Parse(Console.ReadLine());
+        double b = double.Parse(Console.ReadLine());
+        double c = double.Parse(Console.ReadLine());
+        double d = double.Parse(Console.ReadLine());
+
+        double am, gm;
+
+        Mean(a, b, out am, out gm);
+        Console.WriteLine($" {am}, {gm}");
+
+        Mean(a, c, out am, out gm);
+        Console.WriteLine($" {am}, {gm}");
+
+        Mean(a, d, out am, out gm);
+        Console.WriteLine($" {am}, {gm}");
+    }
+    
+    //func 25
+    
+    static void Tr(double a, out double p, out double s)
+    {
+        p = 3 * a;
+        s = (a * a * Math.Sqrt(3)) / 4.0;
+    }
+
+    static void Main()
+    {
+        for (int i = 0; i < 3; i++)
+        {
+            double a = double.Parse(Console.ReadLine());
+            Tr(a, out double p, out double s);
+            Console.WriteLine($"P = {p}, S = {s}");
+        }
+    }
+    
+    //func 26
+    
+    static void Re(double x1, double y1, double x2, double y2, out double p, out double s)
+    {
+        double width = Math.Abs(x2 - x1);
+        double height = Math.Abs(y2 - y1);
+        p = 2 * (width + height);
+        s = width * height;
+    }
+
+    static void Main()
+    {
+        for (int i = 0; i < 3; i++)
+        {
+            double x1 = double.Parse(Console.ReadLine());
+            double y1 = double.Parse(Console.ReadLine());
+            double x2 = double.Parse(Console.ReadLine());
+            double y2 = double.Parse(Console.ReadLine());
+
+            Re(x1, y1, x2, y2, out double p, out double s);
+            Console.WriteLine($"P = {p}, S = {s}");
+        }
+    }
+    
+    //func 27
+    
+    static void Di(int k, out int c, out int s)
+    {
+        c = 0;
+        s = 0;
+        while (k > 0)
+        {
+            s += k % 10;
+            c++;
+            k /= 10;
+        }
+    }
+
+    static void Main()
+    {
+        for (int i = 0; i < 5; i++)
+        {
+            int k = int.Parse(Console.ReadLine());
+            Di(k, out int c, out int s);
+            Console.WriteLine($"Miqdor = {c}, Jam = {s}");
+        }
+    }
+    
+    //func 28
+    
+    static int InvDigits(int k)
+    {
+        int inv = 0;
+        while (k > 0)
+        {
+            inv = inv * 10 + (k % 10);
+            k /= 10;
+        }
+        return inv;
+    }
+
+    static void Main()
+    {
+        for (int i = 0; i < 5; i++)
+        {
+            int k = int.Parse(Console.ReadLine());
+            Console.WriteLine(InvDigits(k));
+        }
+    }
+    
+    //func 29
+    
+    static int Ad(int d, int k)
+    {
+        return k * 10 + d;
+    }
+
+    static void Main()
+    {
+        int k = int.Parse(Console.ReadLine());
+        int d1 = int.Parse(Console.ReadLine());
+        int d2 = int.Parse(Console.ReadLine());
+
+        k = Ad(d1, k);
+        Console.WriteLine(k);
+
+        k = Ad(d2, k);
+        Console.WriteLine(k);
+    }
+    
+    
+    //func 30
+
+    static void  swapp(ref double   x, ref double y)
+    {
+        double r = x;
+        x = y;
+        y = r;
+    }
+
+    static void Main()
+    {
+        double a = double.Parse(Console.ReadLine());
+        double b=double.Parse(Console.ReadLine());
+        double c=double.Parse(Console.ReadLine());
+        double d=double.Parse(Console.ReadLine());
+        
+        swapp(ref a,ref b);
+        swapp(ref c,ref d);
+        swapp(ref b,ref c);
+        Console.WriteLine($"{a} + {b} + {c} = {d}");
+    }
+    
+    
+    */
+    
+    
     }
     
     
@@ -446,4 +678,3 @@ public class Func
 
 
 
-}
