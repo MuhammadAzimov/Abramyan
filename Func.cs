@@ -662,10 +662,251 @@ public class Func
     }
     
     
-    */
     
     
+    //func 31
+    
+    static void Swap(double[] X, int I, int J)
+    {
+        double r = X[I];
+        X[I] = X[J];
+        X[J] = r;
     }
+
+    static void Main()
+    {
+        double a = double.Parse(Console.ReadLine());
+        double b=double.Parse(Console.ReadLine());
+        double c=double.Parse(Console.ReadLine());
+        double d=double.Parse(Console.ReadLine());
+        
+        Swap(ref a, ref b);
+        Swap(ref c, ref d);
+        Swap(ref b, ref c);
+        Console.WriteLine($"{a}{b}{c}{d}");
+        
+        
+        //func 32
+        
+        static void Minmax(double[] X, int I, int J)
+        {
+            if (X[I] > X[J])
+            {
+                double t = X[I];
+                X[I] = X[J];
+                X[J] = t;
+            }
+        }
+
+        static void Main()
+        {
+            double a = double.Parse(Console.ReadLine());
+            double b = double.Parse(Console.ReadLine());
+            double c = double.Parse(Console.ReadLine());
+            double d = double.Parse(Console.ReadLine());
+
+           Minmax(ref a, ref b);
+           Minmax(ref c, ref d);
+           Minmax(ref b, ref c);
+            Console.WriteLine($"{a}{b}{c}{d}");
+
+        }
+        
+        //func 33
+        
+        static void S(double[] X)
+        {
+            if (X[0] > X[1]) { double t = X[0]; X[0] = X[1]; X[1] = t; }
+            if (X[1] > X[2]) { double t = X[1]; X[1] = X[2]; X[2] = t; }
+            if (X[0] > X[1]) { double t = X[0]; X[0] = X[1]; X[1] = t; }
+        }
+
+        static void Main()
+        {
+            double a = double.Parse(Console.ReadLine());
+            double b = double.Parse(Console.ReadLine());
+            double c = double.Parse(Console.ReadLine());
+            double d = double.Parse(Console.ReadLine());
+
+            Swap(ref a, ref b);
+            Swap(ref c, ref d);
+            Swap(ref b, ref c);
+            Console.WriteLine($"{a}{b}{c}{d}"); 
+        }
+        
+        //func 34
+        
+        static void SortDec3(double[] X)
+        {
+            if (X[0] < X[1]) { double t = X[0]; X[0] = X[1]; X[1] = t; }
+            if (X[1] < X[2]) { double t = X[1]; X[1] = X[2]; X[2] = t; }
+            if (X[0] < X[1]) { double t = X[0]; X[0] = X[1]; X[1] = t; }
+        }
+
+        static void Main()
+        {
+            double a = double.Parse(Console.ReadLine());
+            double b = double.Parse(Console.ReadLine());
+            double c = double.Parse(Console.ReadLine());
+            double d = double.Parse(Console.ReadLine());
+
+            Swap(ref a, ref b);
+            Swap(ref c, ref d);
+            Swap(ref b, ref c);
+            Console.WriteLine($"{a}{b}{c}{d}");  
+        }
+        
+        //func 35
+        
+        static void Sh(double[] X)
+        {
+            double t = X[2];
+            X[2] = X[1];
+            X[1] = X[0];
+            X[0] = t;
+        }
+        static void Main()
+        {
+            double a = double.Parse(Console.ReadLine());
+            double b = double.Parse(Console.ReadLine());
+            double c = double.Parse(Console.ReadLine());
+            double d = double.Parse(Console.ReadLine());
+
+           Sh(ref a, ref b);
+           Sh(ref c, ref d);
+           Sh(ref b, ref c);
+            Console.WriteLine($"{a}{b}{c}{d}");  
+        }
+        
+        //func 36
+        
+        static void t(double[] X)
+        {
+            double r = X[0];
+            X[0] = X[1];
+            X[1] = X[2];
+            X[2] = r;
+        }
+        static void Main()
+        {
+            double a = double.Parse(Console.ReadLine());
+            double b = double.Parse(Console.ReadLine());
+            double c = double.Parse(Console.ReadLine());
+            double d = double.Parse(Console.ReadLine());
+
+            t(ref a, ref b);
+            t(ref c, ref d);
+            t(ref b, ref c);
+            Console.WriteLine($"{a}{b}{c}{d}");  
+        }
+        
+        //func 37
+        
+        static double Po(double A, double B)
+        {
+            if (A <= 0)
+                return 0;
+            return Math.Exp(B * Math.Log(A));
+        }
+        static void Main()
+        {
+            double a = double.Parse(Console.ReadLine());
+            double b = double.Parse(Console.ReadLine());
+            double c = double.Parse(Console.ReadLine());
+            double d = double.Parse(Console.ReadLine());
+
+            Po(ref a, ref b);
+            Po(ref c, ref d);
+            Po(ref b, ref c);
+            Console.WriteLine($"{a}{b}{c}{d}");  
+        }
+        
+        //func 38
+        
+        static double P(double A, int N)
+        {
+            if (N == 0)
+                return 1;
+
+            double res = 1.0;
+            int count = Math.Abs(N);
+            for (int i = 0; i < count; i++)
+            {
+                res *= A;
+            }
+
+            return N > 0 ? res : 1.0 / res;
+        }
+        static void Main()
+        {
+            double a = double.Parse(Console.ReadLine());
+            double b = double.Parse(Console.ReadLine());
+            double c = double.Parse(Console.ReadLine());
+            double d = double.Parse(Console.ReadLine());
+
+            P(ref a, ref b);
+            P(ref c, ref d);
+            P(ref b, ref c);
+            Console.WriteLine($"{a}{b}{c}{d}");  
+        }
+        
+        //func 39
+        
+        static double y(double A, double B)
+        {
+            if (B % 1 == 0)
+                return P(A, (int)B);
+            else
+                return P(A, B);
+        }
+        static void Main()
+        {
+            double a = double.Parse(Console.ReadLine());
+            double b = double.Parse(Console.ReadLine());
+            double c = double.Parse(Console.ReadLine());
+            double d = double.Parse(Console.ReadLine());
+
+           y(ref a, ref b);
+           y(ref c, ref d);
+           y(ref b, ref c);
+            Console.WriteLine($"{a}{b}{c}{d}");  
+        }
+        
+        //func 40
+        
+        static double Ex(double x, double e)
+        {
+            double sum = 1.0;
+            double term = 1.0;
+            int n = 1;
+
+            while (true)
+            {
+                term = term * x / n;
+                if (Math.Abs(term) < e)
+                    break;
+                sum += term;
+                n++;
+            }
+
+            return sum;
+        }
+        double x = 1.0;
+        double[] e = { 1e-1, 1e-2, 1e-3, 1e-4, 1e-5, 1e-6 };
+        foreach (double eps in e)
+        {
+            Console.WriteLine($"  eps={eps}: {e(x, e)}");
+        }
+        
+        */
+
+
+    }
+    
+    
+    
+    
+    
     
     
     
