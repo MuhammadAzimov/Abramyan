@@ -893,12 +893,318 @@ public class Func
         }
         double x = 1.0;
         double[] e = { 1e-1, 1e-2, 1e-3, 1e-4, 1e-5, 1e-6 };
-        foreach (double eps in e)
+        foreach (double y in e)
         {
-            Console.WriteLine($"  eps={eps}: {e(x, e)}");
+            Console.WriteLine($"  y={y}: {e(x, e)}");
         }
         
-        */
+        
+    
+    //func 41
+    static double Sin1(double x, double y)
+    {
+        double sum = 0.0;
+        double term = x; 
+        int n = 0;
+
+        while (Math.Abs(term) >= y)
+        {
+            sum += term;
+            n++;
+            term = -term * x * x / ((2 * n) * (2 * n + 1));
+        }
+        return sum;
+    }
+
+    static void Main()
+    {
+     
+        double x = double.Parse(Console.ReadLine());
+
+        for (int i = 1; i <= 6; i++)
+        {
+            double y = double.Parse(Console.ReadLine());
+            Console.WriteLine($"({x}, {y}) = {Sin1(x, y)}");
+        }
+    }  
+    //func 42
+    static double Cos1(double x, double eps)
+    {
+        double sum = 0.0;
+        double term = 1.0; 
+        int n = 0;
+
+        while (Math.Abs(term) >= eps)
+        {
+            sum += term;
+            n++;
+            term = -term * x * x / ((2 * n - 1) * (2 * n));
+        }
+        return sum;
+    }
+
+    static void Main()
+    {
+        Console.Write("x = ");
+        double x = double.Parse(Console.ReadLine());
+
+        for (int i = 1; i <= 6; i++)
+        {
+            double eps = double.Parse(Console.ReadLine());
+            Console.WriteLine($"({x}, {eps}) = {Cos1(x, eps)}");
+        }
+    }
+    //func 43
+    static double Ln1(double x, double eps)
+    {
+        double sum = 0.0;
+        double power = x; 
+        int n = 0;
+        double term = power / (n + 1);
+
+        while (Math.Abs(term) >= eps)
+        {
+            sum += term;
+            n++;
+            power = -power * x;
+            term = power / (n + 1);
+        }
+        return sum;
+    }
+
+    static void Main()
+    {
+       
+        double x = double.Parse(Console.ReadLine());
+
+        for (int i = 1; i <= 6; i++)
+        {
+           
+            double eps = double.Parse(Console.ReadLine());
+            Console.WriteLine($"({x}, {eps}) = {Ln1(x, eps)}");
+        }
+    }
+   // func 44
+   static double Atan1(double x, double eps)
+   {
+       double sum = 0.0;
+       double power = x; 
+       int n = 0;
+       double term = power / (2 * n + 1);
+
+       while (Math.Abs(term) >= eps)
+       {
+           sum += term;
+           n++;
+           power = -power * x * x;
+           term = power / (2 * n + 1);
+       }
+       return sum;
+   }
+
+   static void Main()
+   {
+       double x = double.Parse(Console.ReadLine());
+
+       for (int i = 1; i <= 6; i++)
+       {
+           double eps = double.Parse(Console.ReadLine());
+           Console.WriteLine($"({x}, {eps}) = {Atan1(x, eps)}");
+       }
+   }
+   //func 45
+   static double Power4(double x, double a, double eps)
+   {
+       double sum = 0.0;
+       double term = 1.0; 
+       int n = 0;
+
+       while (Math.Abs(term) >= eps)
+       {
+           sum += term;
+           n++;
+           term = term * (a - n + 1) * x / n;
+       }
+       return sum;
+   }
+
+   static void Main()
+   {
+       double x = double.Parse(Console.ReadLine());
+       double a = double.Parse(Console.ReadLine());
+
+       for (int i = 1; i <= 6; i++)
+       {
+           Console.Write($"eps[{i}] = ");
+           double eps = double.Parse(Console.ReadLine());
+           Console.WriteLine($"Power4({x}, {a}, {eps}) = {Power4(x, a, eps)}");
+       }
+   }
+    
+     //func 46
+     static int GCD2(int A, int B)
+         {
+             A = Math.Abs(A);
+             B = Math.Abs(B);
+             while (B != 0)
+             {
+                 int temp = B;
+                 B = A % B;
+                 A = temp;
+             }
+             return A;
+         }
+     
+         static void Main()
+         {
+             int A = int.Parse(Console.ReadLine());
+             int B = int.Parse(Console.ReadLine());
+             int C = int.Parse(Console.ReadLine());
+             int D = int.Parse(Console.ReadLine());
+     
+             Console.WriteLine($"{GCD2(A, B)}");
+             Console.WriteLine($"{GCD2(A, C)}");
+             Console.WriteLine($"{GCD2(A, D)}");
+         }
+     
+     //func 47
+     
+     static int GCD2(int A, int B)
+         {
+             A = Math.Abs(A);
+             B = Math.Abs(B);
+             while (B != 0)
+             {
+                 int temp = B;
+                 B = A % B;
+                 A = temp;
+             }
+             return A;
+         }
+     
+         static void Frac1(int a, int b, out int p, out int q)
+         {
+             int gcd = GCD2(a, b);
+             p = a / gcd;
+             q = b / gcd;
+     
+             if (q < 0)
+             {
+                 p = -p;
+                 q = -q;
+             }
+         }
+     
+         static void Main()
+         {
+             int a = int.Parse(Console.ReadLine());
+             int b = int.Parse(Console.ReadLine());
+             int c = int.Parse(Console.ReadLine());
+             int d = int.Parse(Console.ReadLine());
+             int e = int.Parse(Console.ReadLine());
+             int f = int.Parse(Console.ReadLine());
+             int g = int.Parse(Console.ReadLine());
+             int h = int.Parse(Console.ReadLine());
+     
+             int p, q;
+     
+             Frac1(a * d + c * b, b * d, out p, out q);
+             Console.WriteLine($"{p}/{q}");
+     
+             Frac1(a * f + e * b, b * f, out p, out q);
+             Console.WriteLine($"{p}/{q}");
+     
+             Frac1(a * h + g * b, b * h, out p, out q);
+             Console.WriteLine($" {p}/{q}");
+         }
+         
+         //func 48
+         
+         static int GCD2(int A, int B)
+         {
+             A = Math.Abs(A);
+             B = Math.Abs(B);
+             while (B != 0)
+             {
+                 int temp = B;
+                 B = A % B;
+                 A = temp;
+             }
+             return A;
+         }
+
+         static int LCM2(int A, int B)
+         {
+             return A * (B / GCD2(A, B));
+         }
+
+         static void Main()
+         {
+              int A = int.Parse(Console.ReadLine());
+              int B = int.Parse(Console.ReadLine());
+              int C = int.Parse(Console.ReadLine());
+              int D = int.Parse(Console.ReadLine());
+
+             Console.WriteLine($" {LCM2(A, B)}");
+             Console.WriteLine($" {LCM2(A, C)}");
+             Console.WriteLine($" {LCM2(A, D)}");
+         }
+         
+         //func 49
+         
+         static int GCD2(int A, int B)
+         {
+             A = Math.Abs(A);
+             B = Math.Abs(B);
+             while (B != 0)
+             {
+                 int temp = B;
+                 B = A % B;
+                 A = temp;
+             }
+             return A;
+         }
+
+         static int GCD3(int A, int B, int C)
+         {
+             return GCD2(GCD2(A, B), C);
+         }
+
+         static void Main()
+         {
+              int A = int.Parse(Console.ReadLine());
+              int B = int.Parse(Console.ReadLine());
+              int C = int.Parse(Console.ReadLine());
+              int D = int.Parse(Console.ReadLine());
+
+             Console.WriteLine($" {GCD3(A, B, C)}");
+             Console.WriteLine($" {GCD3(A, C, D)}");
+             Console.WriteLine($" {GCD3(B, C, D)}");
+         }
+         
+         //func 50
+         
+         static (int H, int M, int S) TimeToHMS(int T)
+         {
+             int H = T / 3600;
+             int M = (T % 3600) / 60;
+             int S = T % 60;
+             return (H, M, S);
+         }
+
+         static void Main()
+         {
+             for (int i = 1; i <= 5; i++)
+             {
+                 int T = int.Parse(Console.ReadLine());
+
+                 var result = TimeToHMS(T);
+                 Console.WriteLine($"{T}  = {result.H}  {result.M} {result.S} ");
+             }
+         }
+         
+         */
+    
 
 
     }
