@@ -28,8 +28,8 @@ public class Func
 
     static void Main()
     {
-        double a=double.Parse(Console.ReadLine());
-        double b=double.Parse(Console.ReadLine());
+        double a=double.Parse(Console.RdLine());
+        double b=double.Parse(Console.RdLine());
 
         int result = Sing(a) + Sing(b);
         Console.WriteLine(Sing (a) );
@@ -59,9 +59,9 @@ public class Func
 
     static void Main()
     {
-        double a=double.Parse(Console.ReadLine());
-        double b=double.Parse(Console.ReadLine());
-        double c=double.Parse(Console.ReadLine());
+        double a=double.Parse(Console.RdLine());
+        double b=double.Parse(Console.RdLine());
+        double c=double.Parse(Console.RdLine());
         double result = RootCount(a,b,c);
         Console.WriteLine($"{a}{b}{c}");
     }
@@ -78,7 +78,7 @@ public class Func
         for (int i = 1; i <= 3; i++)
         {
            
-            double r = double.Parse(Console.ReadLine());
+            double r = double.Parse(Console.RdLine());
             Console.WriteLine($" {i} {CircleS(r)}");
         }
     }
@@ -93,13 +93,13 @@ public class Func
         for (int i = 1; i <= 3; i++)
         {
             
-            double r1 = double.Parse(Console.ReadLine());
-            double r2 = double.Parse(Console.ReadLine());
+            double r1 = double.Parse(Console.RdLine());
+            double r2 = double.Parse(Console.RdLine());
             Console.WriteLine($"{i} = {RingS(r1, r2)}");
         }
     }
     //finc 5
-    static double TriangleP(double a, double h)
+    static doubletriangleP(double a, double h)
     {
         double halfA = a / 2.0;
         double b = Math.Sqrt(halfA * halfA + h * h);
@@ -110,9 +110,9 @@ public class Func
     {
         for (int i = 1; i <= 3; i++)
         {
-            double a = double.Parse(Console.ReadLine());
+            double a = double.Parse(Console.RdLine());
         
-            double h = double.Parse(Console.ReadLine());
+            double h = double.Parse(Console.RdLine());
             Console.WriteLine($"{i} = {TriangleP(a, h)}");
         }
     }
@@ -132,9 +132,9 @@ public class Func
 
     static void Main()
     {
-        int A = int.Parse(Console.ReadLine());
-        int B = int.Parse(Console.ReadLine());
-        int C = int.Parse(Console.ReadLine());
+        int A = int.Parse(Console.RdLine());
+        int B = int.Parse(Console.RdLine());
+        int C = int.Parse(Console.RdLine());
 
         Console.WriteLine($" {SumRange(A, B)}");
         Console.WriteLine($" {SumRange(B, C)}");
@@ -157,15 +157,15 @@ public class Func
     static void Main()
     {
        
-        double A = double.Parse(Console.ReadLine());
+        double A = double.Parse(Console.RdLine());
         
-        double B = double.Parse(Console.ReadLine());
+        double B = double.Parse(Console.RdLine());
 
-        int N1 = int.Parse(Console.ReadLine());
+        int N1 = int.Parse(Console.RdLine());
       
-        int N2 = int.Parse(Console.ReadLine());
+        int N2 = int.Parse(Console.RdLine());
        
-        int N3 = int.Parse(Console.ReadLine());
+        int N3 = int.Parse(Console.RdLine());
 
         Console.WriteLine($" {Calc(A, B, N1)}");
         Console.WriteLine($" {Calc(A, B, N2)}");
@@ -188,9 +188,9 @@ public class Func
         for (int i = 1; i <= 3; i++)
         {0--
         
-            double x = double.Parse(Console.ReadLine());
+            double x = double.Parse(Console.RdLine());
         
-            double y = double.Parse(Console.ReadLine());
+            double y = double.Parse(Console.RdLine());
             Console.WriteLine($"{Quarter(x, y)}");
         }
     }
@@ -207,7 +207,7 @@ public class Func
         for (int i = 1; i <= 10; i++)
         {
            
-            int k = int.Parse(Console.ReadLine());
+            int k = int.Parse(Console.RdLine());
             if (Even(k))
             {
                 evenCount++;
@@ -233,7 +233,7 @@ public class Func
         for (int i = 1; i <= 10; i++)
         {
            
-            int k = int.Parse(Console.ReadLine());
+            int k = int.Parse(Console.RdLine());
             if (IsSquare(k))
             {
                 squareCount++;
@@ -262,7 +262,7 @@ public class Func
         int count = 0;
         for (int i = 0; i < 10; i++)
         {
-            int k = int.Parse(Console.ReadLine()!);
+            int k = int.Parse(Console.RdLine()!);
             if (IsPower5(k))
             {
                 count++;
@@ -283,12 +283,12 @@ public class Func
 
     static void Main()
     {
-        int n = int.Parse(Console.ReadLine()!);
+        int n = int.Parse(Console.RdLine()!);
         int count = 0;
 
         for (int i = 0; i < 10; i++)
         {
-            int k = int.Parse(Console.ReadLine()!);
+            int k = int.Parse(Console.RdLine()!);
             if (IsPowerN(k, n))
             {
                 count++;
@@ -297,7 +297,7 @@ public class Func
         Console.WriteLine(count);
     }
     //func 13
-    static bool IsPrime(int n)
+    static bool IsPe(int n)
     {
         if (n <= 1) return false;
         for (int i = 2; i * i <= n; i++)
@@ -315,8 +315,8 @@ public class Func
         int count = 0;
         for (int i = 0; i < 10; i++)
         {
-            int n = int.Parse(Console.ReadLine()!);
-            if (IsPrime(n))
+            int n = int.Parse(Console.RdLine()!);
+            if (IsPe(n))
             {
                 count++;
             }
@@ -339,7 +339,7 @@ public class Func
     {
         for (int i = 0; i < 5; i++)
         {
-            int k = int.Parse(Console.ReadLine()!);
+            int k = int.Parse(Console.RdLine()!);
             Console.WriteLine(DigitCount(k));
         }
     }
@@ -358,7 +358,7 @@ public class Func
     {
         for (int i = 0; i < 5; i++)
         {
-            int k = int.Parse(Console.ReadLine()!);
+            int k = int.Parse(Console.RdLine()!);
             for (int pos = 1; pos <= 5; pos++)
             {
                 Console.Write(DigitN(k, pos) + " ");
@@ -385,7 +385,7 @@ public class Func
         int count = 0;
         for (int i = 0; i < 10; i++)
         {
-            int k = int.Parse(Console.ReadLine()!);
+            int k = int.Parse(Console.RdLine()!);
             if (IsPalindrome(k))
             {
                 count++;
@@ -412,7 +412,7 @@ public class Func
     {
         for (int i = 0; i < 5; i++)
         {
-            int n = int.Parse(Console.ReadLine()!);
+            int n = int.Parse(Console.RdLine()!);
             Console.WriteLine(Fact(n));
         }
     }
@@ -431,7 +431,7 @@ public class Func
     {
         for (int i = 0; i < 5; i++)
         {
-            int n = int.Parse(Console.ReadLine()!);
+            int n = int.Parse(Console.RdLine()!);
             Console.WriteLine(Fact2(n));
         }
     }
@@ -462,7 +462,7 @@ public class Func
     {
         for(int i=1;i<=5;i++)
         {
-            int n = int.Parse(Console.ReadLine());
+            int n = int.Parse(Console.RdLine());
             int t = Fib(n);
             Console.WriteLine(t);
 
@@ -481,7 +481,7 @@ public class Func
 
     static void Main()
     {
-        int a=int.Parse(Console.ReadLine());
+        int a=int.Parse(Console.RdLine());
         kub(int a);
         Console.WriteLine(kub);
     }
@@ -498,41 +498,41 @@ public class Func
 
     static void Main()
     {
-        int a=int.Parse(Console.ReadLine());
+        int a=int.Parse(Console.RdLine());
         cub(double a, out double p2, out double p3, out double p4);
         Console.WriteLine(cub);
     }
     
     //func 24
 
-    static void Mean(double x, double y, out double aMean, out double gMean)
+    static void Mn(double x, double y, out double aMn, out double gMn)
     {
-        aMean = (x + y) / 2.0;
-        gMean = Math.Sqrt(x * y);
+        aMn = (x + y) / 2.0;
+        gMn = Math.Sqrt(x * y);
     }
 
     static void Main()
     {
-        double a = double.Parse(Console.ReadLine());
-        double b = double.Parse(Console.ReadLine());
-        double c = double.Parse(Console.ReadLine());
-        double d = double.Parse(Console.ReadLine());
+        double a = double.Parse(Console.RdLine());
+        double b = double.Parse(Console.RdLine());
+        double c = double.Parse(Console.RdLine());
+        double d = double.Parse(Console.RdLine());
 
         double am, gm;
 
-        Mean(a, b, out am, out gm);
+        Mn(a, b, out am, out gm);
         Console.WriteLine($" {am}, {gm}");
 
-        Mean(a, c, out am, out gm);
+        Mn(a, c, out am, out gm);
         Console.WriteLine($" {am}, {gm}");
 
-        Mean(a, d, out am, out gm);
+        Mn(a, d, out am, out gm);
         Console.WriteLine($" {am}, {gm}");
     }
     
     //func 25
     
-    static void Tr(double a, out double p, out double s)
+    static voidtr(double a, out double p, out double s)
     {
         p = 3 * a;
         s = (a * a * Math.Sqrt(3)) / 4.0;
@@ -542,8 +542,8 @@ public class Func
     {
         for (int i = 0; i < 3; i++)
         {
-            double a = double.Parse(Console.ReadLine());
-            Tr(a, out double p, out double s);
+            double a = double.Parse(Console.RdLine());
+           tr(a, out double p, out double s);
             Console.WriteLine($"P = {p}, S = {s}");
         }
     }
@@ -562,10 +562,10 @@ public class Func
     {
         for (int i = 0; i < 3; i++)
         {
-            double x1 = double.Parse(Console.ReadLine());
-            double y1 = double.Parse(Console.ReadLine());
-            double x2 = double.Parse(Console.ReadLine());
-            double y2 = double.Parse(Console.ReadLine());
+            double x1 = double.Parse(Console.RdLine());
+            double y1 = double.Parse(Console.RdLine());
+            double x2 = double.Parse(Console.RdLine());
+            double y2 = double.Parse(Console.RdLine());
 
             Re(x1, y1, x2, y2, out double p, out double s);
             Console.WriteLine($"P = {p}, S = {s}");
@@ -590,7 +590,7 @@ public class Func
     {
         for (int i = 0; i < 5; i++)
         {
-            int k = int.Parse(Console.ReadLine());
+            int k = int.Parse(Console.RdLine());
             Di(k, out int c, out int s);
             Console.WriteLine($"Miqdor = {c}, Jam = {s}");
         }
@@ -613,7 +613,7 @@ public class Func
     {
         for (int i = 0; i < 5; i++)
         {
-            int k = int.Parse(Console.ReadLine());
+            int k = int.Parse(Console.RdLine());
             Console.WriteLine(InvDigits(k));
         }
     }
@@ -627,9 +627,9 @@ public class Func
 
     static void Main()
     {
-        int k = int.Parse(Console.ReadLine());
-        int d1 = int.Parse(Console.ReadLine());
-        int d2 = int.Parse(Console.ReadLine());
+        int k = int.Parse(Console.RdLine());
+        int d1 = int.Parse(Console.RdLine());
+        int d2 = int.Parse(Console.RdLine());
 
         k = Ad(d1, k);
         Console.WriteLine(k);
@@ -650,10 +650,10 @@ public class Func
 
     static void Main()
     {
-        double a = double.Parse(Console.ReadLine());
-        double b=double.Parse(Console.ReadLine());
-        double c=double.Parse(Console.ReadLine());
-        double d=double.Parse(Console.ReadLine());
+        double a = double.Parse(Console.RdLine());
+        double b=double.Parse(Console.RdLine());
+        double c=double.Parse(Console.RdLine());
+        double d=double.Parse(Console.RdLine());
         
         swapp(ref a,ref b);
         swapp(ref c,ref d);
@@ -675,10 +675,10 @@ public class Func
 
     static void Main()
     {
-        double a = double.Parse(Console.ReadLine());
-        double b=double.Parse(Console.ReadLine());
-        double c=double.Parse(Console.ReadLine());
-        double d=double.Parse(Console.ReadLine());
+        double a = double.Parse(Console.RdLine());
+        double b=double.Parse(Console.RdLine());
+        double c=double.Parse(Console.RdLine());
+        double d=double.Parse(Console.RdLine());
         
         Swap(ref a, ref b);
         Swap(ref c, ref d);
@@ -700,10 +700,10 @@ public class Func
 
         static void Main()
         {
-            double a = double.Parse(Console.ReadLine());
-            double b = double.Parse(Console.ReadLine());
-            double c = double.Parse(Console.ReadLine());
-            double d = double.Parse(Console.ReadLine());
+            double a = double.Parse(Console.RdLine());
+            double b = double.Parse(Console.RdLine());
+            double c = double.Parse(Console.RdLine());
+            double d = double.Parse(Console.RdLine());
 
            Minmax(ref a, ref b);
            Minmax(ref c, ref d);
@@ -723,10 +723,10 @@ public class Func
 
         static void Main()
         {
-            double a = double.Parse(Console.ReadLine());
-            double b = double.Parse(Console.ReadLine());
-            double c = double.Parse(Console.ReadLine());
-            double d = double.Parse(Console.ReadLine());
+            double a = double.Parse(Console.RdLine());
+            double b = double.Parse(Console.RdLine());
+            double c = double.Parse(Console.RdLine());
+            double d = double.Parse(Console.RdLine());
 
             Swap(ref a, ref b);
             Swap(ref c, ref d);
@@ -745,10 +745,10 @@ public class Func
 
         static void Main()
         {
-            double a = double.Parse(Console.ReadLine());
-            double b = double.Parse(Console.ReadLine());
-            double c = double.Parse(Console.ReadLine());
-            double d = double.Parse(Console.ReadLine());
+            double a = double.Parse(Console.RdLine());
+            double b = double.Parse(Console.RdLine());
+            double c = double.Parse(Console.RdLine());
+            double d = double.Parse(Console.RdLine());
 
             Swap(ref a, ref b);
             Swap(ref c, ref d);
@@ -767,10 +767,10 @@ public class Func
         }
         static void Main()
         {
-            double a = double.Parse(Console.ReadLine());
-            double b = double.Parse(Console.ReadLine());
-            double c = double.Parse(Console.ReadLine());
-            double d = double.Parse(Console.ReadLine());
+            double a = double.Parse(Console.RdLine());
+            double b = double.Parse(Console.RdLine());
+            double c = double.Parse(Console.RdLine());
+            double d = double.Parse(Console.RdLine());
 
            Sh(ref a, ref b);
            Sh(ref c, ref d);
@@ -789,10 +789,10 @@ public class Func
         }
         static void Main()
         {
-            double a = double.Parse(Console.ReadLine());
-            double b = double.Parse(Console.ReadLine());
-            double c = double.Parse(Console.ReadLine());
-            double d = double.Parse(Console.ReadLine());
+            double a = double.Parse(Console.RdLine());
+            double b = double.Parse(Console.RdLine());
+            double c = double.Parse(Console.RdLine());
+            double d = double.Parse(Console.RdLine());
 
             t(ref a, ref b);
             t(ref c, ref d);
@@ -810,10 +810,10 @@ public class Func
         }
         static void Main()
         {
-            double a = double.Parse(Console.ReadLine());
-            double b = double.Parse(Console.ReadLine());
-            double c = double.Parse(Console.ReadLine());
-            double d = double.Parse(Console.ReadLine());
+            double a = double.Parse(Console.RdLine());
+            double b = double.Parse(Console.RdLine());
+            double c = double.Parse(Console.RdLine());
+            double d = double.Parse(Console.RdLine());
 
             Po(ref a, ref b);
             Po(ref c, ref d);
@@ -839,10 +839,10 @@ public class Func
         }
         static void Main()
         {
-            double a = double.Parse(Console.ReadLine());
-            double b = double.Parse(Console.ReadLine());
-            double c = double.Parse(Console.ReadLine());
-            double d = double.Parse(Console.ReadLine());
+            double a = double.Parse(Console.RdLine());
+            double b = double.Parse(Console.RdLine());
+            double c = double.Parse(Console.RdLine());
+            double d = double.Parse(Console.RdLine());
 
             P(ref a, ref b);
             P(ref c, ref d);
@@ -861,10 +861,10 @@ public class Func
         }
         static void Main()
         {
-            double a = double.Parse(Console.ReadLine());
-            double b = double.Parse(Console.ReadLine());
-            double c = double.Parse(Console.ReadLine());
-            double d = double.Parse(Console.ReadLine());
+            double a = double.Parse(Console.RdLine());
+            double b = double.Parse(Console.RdLine());
+            double c = double.Parse(Console.RdLine());
+            double d = double.Parse(Console.RdLine());
 
            y(ref a, ref b);
            y(ref c, ref d);
@@ -884,7 +884,7 @@ public class Func
             {
                 term = term * x / n;
                 if (Math.Abs(term) < e)
-                    break;
+                    brk;
                 sum += term;
                 n++;
             }
@@ -893,7 +893,7 @@ public class Func
         }
         double x = 1.0;
         double[] e = { 1e-1, 1e-2, 1e-3, 1e-4, 1e-5, 1e-6 };
-        foreach (double y in e)
+        forch (double y in e)
         {
             Console.WriteLine($"  y={y}: {e(x, e)}");
         }
@@ -919,11 +919,11 @@ public class Func
     static void Main()
     {
      
-        double x = double.Parse(Console.ReadLine());
+        double x = double.Parse(Console.RdLine());
 
         for (int i = 1; i <= 6; i++)
         {
-            double y = double.Parse(Console.ReadLine());
+            double y = double.Parse(Console.RdLine());
             Console.WriteLine($"({x}, {y}) = {Sin1(x, y)}");
         }
     }  
@@ -946,11 +946,11 @@ public class Func
     static void Main()
     {
         Console.Write("x = ");
-        double x = double.Parse(Console.ReadLine());
+        double x = double.Parse(Console.RdLine());
 
         for (int i = 1; i <= 6; i++)
         {
-            double eps = double.Parse(Console.ReadLine());
+            double eps = double.Parse(Console.RdLine());
             Console.WriteLine($"({x}, {eps}) = {Cos1(x, eps)}");
         }
     }
@@ -975,12 +975,12 @@ public class Func
     static void Main()
     {
        
-        double x = double.Parse(Console.ReadLine());
+        double x = double.Parse(Console.RdLine());
 
         for (int i = 1; i <= 6; i++)
         {
            
-            double eps = double.Parse(Console.ReadLine());
+            double eps = double.Parse(Console.RdLine());
             Console.WriteLine($"({x}, {eps}) = {Ln1(x, eps)}");
         }
     }
@@ -1004,11 +1004,11 @@ public class Func
 
    static void Main()
    {
-       double x = double.Parse(Console.ReadLine());
+       double x = double.Parse(Console.RdLine());
 
        for (int i = 1; i <= 6; i++)
        {
-           double eps = double.Parse(Console.ReadLine());
+           double eps = double.Parse(Console.RdLine());
            Console.WriteLine($"({x}, {eps}) = {Atan1(x, eps)}");
        }
    }
@@ -1030,13 +1030,13 @@ public class Func
 
    static void Main()
    {
-       double x = double.Parse(Console.ReadLine());
-       double a = double.Parse(Console.ReadLine());
+       double x = double.Parse(Console.RdLine());
+       double a = double.Parse(Console.RdLine());
 
        for (int i = 1; i <= 6; i++)
        {
            Console.Write($"eps[{i}] = ");
-           double eps = double.Parse(Console.ReadLine());
+           double eps = double.Parse(Console.RdLine());
            Console.WriteLine($"Power4({x}, {a}, {eps}) = {Power4(x, a, eps)}");
        }
    }
@@ -1057,10 +1057,10 @@ public class Func
      
          static void Main()
          {
-             int A = int.Parse(Console.ReadLine());
-             int B = int.Parse(Console.ReadLine());
-             int C = int.Parse(Console.ReadLine());
-             int D = int.Parse(Console.ReadLine());
+             int A = int.Parse(Console.RdLine());
+             int B = int.Parse(Console.RdLine());
+             int C = int.Parse(Console.RdLine());
+             int D = int.Parse(Console.RdLine());
      
              Console.WriteLine($"{GCD2(A, B)}");
              Console.WriteLine($"{GCD2(A, C)}");
@@ -1097,14 +1097,14 @@ public class Func
      
          static void Main()
          {
-             int a = int.Parse(Console.ReadLine());
-             int b = int.Parse(Console.ReadLine());
-             int c = int.Parse(Console.ReadLine());
-             int d = int.Parse(Console.ReadLine());
-             int e = int.Parse(Console.ReadLine());
-             int f = int.Parse(Console.ReadLine());
-             int g = int.Parse(Console.ReadLine());
-             int h = int.Parse(Console.ReadLine());
+             int a = int.Parse(Console.RdLine());
+             int b = int.Parse(Console.RdLine());
+             int c = int.Parse(Console.RdLine());
+             int d = int.Parse(Console.RdLine());
+             int e = int.Parse(Console.RdLine());
+             int f = int.Parse(Console.RdLine());
+             int g = int.Parse(Console.RdLine());
+             int h = int.Parse(Console.RdLine());
      
              int p, q;
      
@@ -1140,10 +1140,10 @@ public class Func
 
          static void Main()
          {
-              int A = int.Parse(Console.ReadLine());
-              int B = int.Parse(Console.ReadLine());
-              int C = int.Parse(Console.ReadLine());
-              int D = int.Parse(Console.ReadLine());
+              int A = int.Parse(Console.RdLine());
+              int B = int.Parse(Console.RdLine());
+              int C = int.Parse(Console.RdLine());
+              int D = int.Parse(Console.RdLine());
 
              Console.WriteLine($" {LCM2(A, B)}");
              Console.WriteLine($" {LCM2(A, C)}");
@@ -1172,10 +1172,10 @@ public class Func
 
          static void Main()
          {
-              int A = int.Parse(Console.ReadLine());
-              int B = int.Parse(Console.ReadLine());
-              int C = int.Parse(Console.ReadLine());
-              int D = int.Parse(Console.ReadLine());
+              int A = int.Parse(Console.RdLine());
+              int B = int.Parse(Console.RdLine());
+              int C = int.Parse(Console.RdLine());
+              int D = int.Parse(Console.RdLine());
 
              Console.WriteLine($" {GCD3(A, B, C)}");
              Console.WriteLine($" {GCD3(A, C, D)}");
@@ -1184,11 +1184,11 @@ public class Func
          
          //func 50
          
-         static (int H, int M, int S) TimeToHMS(int T)
+         static (int H, int M, int S)timeToHMS(intt)
          {
-             int H = T / 3600;
+             int H =t / 3600;
              int M = (T % 3600) / 60;
-             int S = T % 60;
+             int S =t % 60;
              return (H, M, S);
          }
 
@@ -1196,15 +1196,351 @@ public class Func
          {
              for (int i = 1; i <= 5; i++)
              {
-                 int T = int.Parse(Console.ReadLine());
+                 intt = int.Parse(Console.RdLine());
 
-                 var result = TimeToHMS(T);
+                 var result =timeToHMS(T);
                  Console.WriteLine($"{T}  = {result.H}  {result.M} {result.S} ");
              }
          }
          
-         */
+         
     
+    
+    // func 51
+    static (int H, int M, int S)time(int H, int M, int S, int t)
+    {
+        int t = H * 3600 + M * 60 + S + t;
+        int H =t / 3600;
+        int M = (t % 3600) / 60;
+        int S =t % 60;
+        return (H, M, S);
+    }
+        static void Main()
+    {
+        for (int i = 1; i <= 5; i++)
+        {
+            int h=int.Parse(Console.RdLine());
+            int m = int.Parse(Console.RdLine());
+            int s=int.Parse(Console.RdLine());
+            int t = int.Parse(Console.RdLine());
+
+            var result = time(t);
+            Console.WriteLine($"{t}  = {result.H}  {result.M} {result.S} ");
+        }
+    }
+        
+        //func 52
+        
+        static bool Yr(int Y)
+        {
+            return (Y % 4 == 0 && Y % 100 != 0) || (Y % 400 == 0);
+        }
+
+        static void Main()
+        {
+            for (int i = 0; i < 5; i++)
+            {
+                int Y = int.Parse(Console.RdLine());
+                Console.WriteLine(Yr(Y));
+            }
+        }
+        
+        //func 53
+        static bool Yr(int Y)
+        {
+            return (Y % 4 == 0 && Y % 100 != 0) || (Y % 400 == 0);
+        }
+
+        static int Days(int M, int Y)
+        {
+            if (M == 4 || M == 6 || M == 9 || M == 11)
+            {
+                return 30;
+            }
+            if (M == 2)
+            {
+                return Yr(Y) ? 29 : 28;
+            }
+            return 31;
+        }
+
+        static void Main()
+        {
+            int Y = int.Parse(Console.RdLine());
+            int M1 = int.Parse(Console.RdLine());
+            int M2 = int.Parse(Console.RdLine());
+            int M3 = int.Parse(Console.RdLine());
+
+            Console.WriteLine(Days(M1, Y));
+            Console.WriteLine(Days(M2, Y));
+            Console.WriteLine(Days(M3, Y));
+        }
+
+        //func 54
+        static bool Yr(int Y)
+        {
+            return (Y % 4 == 0 && Y % 100 != 0) || (Y % 400 == 0);
+        }
+
+        static int Days(int M, int Y)
+        {
+            if (M == 4 || M == 6 || M == 9 || M == 11)
+            {
+                return 30;
+            }
+            if (M == 2)
+            {
+                return Yr(Y) ? 29 : 28;
+            }
+            return 31;
+        }
+
+        static (int D, int M, int Y) (int D, int M, int Y)
+        {
+            if (D > 1)
+            {
+                return (D - 1, M, Y);
+            }
+            if (M > 1)
+            {
+                int prevM = M - 1;
+                return (Days(prevM, Y), prevM, Y);
+            }
+            return (31, 12, Y - 1);
+        }
+
+        static void Main()
+        {
+            for (int i = 0; i < 3; i++)
+            {
+                int D = int.Parse(Console.RdLine());
+                int M = int.Parse(Console.RdLine());
+                int Y = int.Parse(Console.RdLine());
+                var res = (D, M, Y);
+                Console.WriteLine($"{res.D} {res.M} {res.Y}");
+            }
+        }
+        
+        //func 55
+        
+        static bool Yr(int Y)
+        {
+            return (Y % 4 == 0 && Y % 100 != 0) || (Y % 400 == 0);
+        }
+
+        static int Days(int M, int Y)
+        {
+            if (M == 4 || M == 6 || M == 9 || M == 11)
+            {
+                return 30;
+            }
+            if (M == 2)
+            {
+                return Yr(Y) ? 29 : 28;
+            }
+            return 31;
+        }
+
+        static (int D, int M, int Y) Next(int D, int M, int Y)
+        {
+            if (D < Days(M, Y))
+            {
+                return (D + 1, M, Y);
+            }
+            if (M < 12)
+            {
+                return (1, M + 1, Y);
+            }
+            return (1, 1, Y + 1);
+        }
+
+        static void Main()
+        {
+            for (int i = 0; i < 3; i++)
+            {
+                int D = int.Parse(Console.RdLine());
+                int M = int.Parse(Console.RdLine());
+                int Y = int.Parse(Console.RdLine());
+                var res = Next(D, M, Y);
+                Console.WriteLine($"{res.D} {res.M} {res.Y}");
+            }
+        }
+
+    //func 56
+    static double Leng(double xA, double yA, double xB, double yB)
+    {
+        return Math.Sqrt(Math.Pow(xA - xB, 2) + Math.Pow(yA - yB, 2));
+    }
+
+    static void Main()
+    {
+        double xA = double.Parse(Console.ReadLine());
+        double yA = double.Parse(Console.ReadLine());
+        double xB = double.Parse(Console.ReadLine());
+        double yB = double.Parse(Console.ReadLine());
+        double xC = double.Parse(Console.ReadLine());
+        double yC = double.Parse(Console.ReadLine());
+        double xD = double.Parse(Console.ReadLine());
+        double yD = double.Parse(Console.ReadLine());
+
+        Console.WriteLine(Leng(xA, yA, xB, yB));
+        Console.WriteLine(Leng(xA, yA, xC, yC));
+        Console.WriteLine(Leng(xA, yA, xD, yD));
+    }
+    
+    //func 57
+    
+    //func 58
+    static double Leng(double xA, double yA, double xB, double yB)
+    {
+        return Math.Sqrt(Math.Pow(xA - xB, 2) + Math.Pow(yA - yB, 2));
+    }
+
+    static double Pe(double xA, double yA, double xB, double yB, double xC, double yC)
+    {
+        double a = Leng(xA, yA, xB, yB);
+        double b = Leng(xB, yB, xC, yC);
+        double c = Leng(xA, yA, xC, yC);
+        return a + b + c;
+    }
+
+    static double Ar(double xA, double yA, double xB, double yB, double xC, double yC)
+    {
+        double p = Pe(xA, yA, xB, yB, xC, yC) / 2.0;
+        double a = Leng(xA, yA, xB, yB);
+        double b = Leng(xB, yB, xC, yC);
+        double c = Leng(xA, yA, xC, yC);
+        return Math.Sqrt(p * (p - a) * (p - b) * (p - c));
+    }
+
+    static void Main()
+    {
+        double xA = double.Parse(Console.ReadLine());
+        double yA = double.Parse(Console.ReadLine());
+        double xB = double.Parse(Console.ReadLine());
+        double yB = double.Parse(Console.ReadLine());
+        double xC = double.Parse(Console.ReadLine());
+        double yC = double.Parse(Console.ReadLine());
+        double xD = double.Parse(Console.ReadLine());
+        double yD = double.Parse(Console.ReadLine());
+
+        Console.WriteLine(Ar(xA, yA, xB, yB, xC, yC));
+        Console.WriteLine(Ar(xA, yA, xB, yB, xD, yD));
+        Console.WriteLine(Ar(xA, yA, xC, yC, xD, yD));
+    }
+    
+
+    
+    //func 59
+    
+    static double Leng(double xA, double yA, double xB, double yB)
+    {
+        return Math.Sqrt(Math.Pow(xA - xB, 2) + Math.Pow(yA - yB, 2));
+    }
+
+    static double Perim(double xA, double yA, double xB, double yB, double xC, double yC)
+    {
+        double a = Leng(xA, yA, xB, yB);
+        double b = Leng(xB, yB, xC, yC);
+        double c = Leng(xA, yA, xC, yC);
+        return a + b + c;
+    }
+
+    static double Area(double xA, double yA, double xB, double yB, double xC, double yC)
+    {
+        double p = Perim(xA, yA, xB, yB, xC, yC) / 2.0;
+        double a = Leng(xA, yA, xB, yB);
+        double b = Leng(xB, yB, xC, yC);
+        double c = Leng(xA, yA, xC, yC);
+        return Math.Sqrt(p * (p - a) * (p - b) * (p - c));
+    }
+
+    static double Dist(double xP, double yP, double xA, double yA, double xB, double yB)
+    {
+        double s = Area(xP, yP, xA, yA, xB, yB);
+        double ab = Leng(xA, yA, xB, yB);
+        return (2.0 * s) / ab;
+    }
+
+    static void Main()
+    {
+        double xP = double.Parse(Console.ReadLine());
+        double yP = double.Parse(Console.ReadLine());
+        double xA = double.Parse(Console.ReadLine());
+        double yA = double.Parse(Console.ReadLine());
+        double xB = double.Parse(Console.ReadLine());
+        double yB = double.Parse(Console.ReadLine());
+        double xC = double.Parse(Console.ReadLine());
+        double yC = double.Parse(Console.ReadLine());
+
+        Console.WriteLine(Dist(xP, yP, xA, yA, xB, yB));
+        Console.WriteLine(Dist(xP, yP, xA, yA, xC, yC));
+        Console.WriteLine(Dist(xP, yP, xB, yB, xC, yC));
+    }
+}
+       //func 60                                              
+
+
+    static double Leng(double xA, double yA, double xB, double yB)
+    {
+        return Math.Sqrt(Math.Pow(xA - xB, 2) + Math.Pow(yA - yB, 2));
+    }
+
+    static double Perim(double xA, double yA, double xB, double yB, double xC, double yC)
+    {
+        double a = Leng(xA, yA, xB, yB);
+        double b = Leng(xB, yB, xC, yC);
+        double c = Leng(xA, yA, xC, yC);
+        return a + b + c;
+    }
+
+    static double Area(double xA, double yA, double xB, double yB, double xC, double yC)
+    {
+        double p = Perim(xA, yA, xB, yB, xC, yC) / 2.0;
+        double a = Leng(xA, yA, xB, yB);
+        double b = Leng(xB, yB, xC, yC);
+        double c = Leng(xA, yA, xC, yC);
+        return Math.Sqrt(p * (p - a) * (p - b) * (p - c));
+    }
+
+    static double Dist(double xP, double yP, double xA, double yA, double xB, double yB)
+    {
+        double s = Area(xP, yP, xA, yA, xB, yB);
+        double ab = Leng(xA, yA, xB, yB);
+        return (2.0 * s) / ab;
+    }
+
+    static (double hA, double hB, double hC) Alts(double xA, double yA, double xB, double yB, double xC, double yC)
+    {
+        double hA = Dist(xA, yA, xB, yB, xC, yC);
+        double hB = Dist(xB, yB, xA, yA, xC, yC);
+        double hC = Dist(xC, yC, xA, yA, xB, yB);
+        return (hA, hB, hC);
+    }
+
+    static void Main()
+    {
+        double xA = double.Parse(Console.ReadLine());
+        double yA = double.Parse(Console.ReadLine());
+        double xB = double.Parse(Console.ReadLine());
+        double yB = double.Parse(Console.ReadLine());
+        double xC = double.Parse(Console.ReadLine());
+        double yC = double.Parse(Console.ReadLine());
+        double xD = double.Parse(Console.ReadLine());
+        double yD = double.Parse(Console.ReadLine());
+
+        var altABC = Alts(xA, yA, xB, yB, xC, yC);
+        Console.WriteLine($"{altABC.hA} {altABC.hB} {altABC.hC}");
+
+        var altABD = Alts(xA, yA, xB, yB, xD, yD);
+        Console.WriteLine($"{altABD.hA} {altABD.hB} {altABD.hC}");
+
+        var altACD = Alts(xA, yA, xC, yC, xD, yD);
+        Console.WriteLine($"{altACD.hA} {altACD.hB} {altACD.hC}");
+    }
+    
+    
+    */
 
 
     }
