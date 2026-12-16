@@ -126,7 +126,7 @@ public class Seriaes
                 k++;
             }
         }
-        */
+        
         //sseries 9
         
         int a=int.Parse(Console.ReadLine());
@@ -195,11 +195,123 @@ public class Seriaes
     
     //series 13
     
+    int sum = 0;
+
+    while (true)
+    {
+        int x = int.Parse(Console.ReadLine());
+        if (x == 0)
+        {
+            break;
+        }
+        if (x > 0)
+        {
+            sum += x;
+        }
+    }
+
+    Console.WriteLine(sum);
     
-         
+    //series 14
+    int k = int.Parse(Console.ReadLine());
+    int count = 0;
+
+    while (true)
+    {
+        int x = int.Parse(Console.ReadLine());
+        if (x == 0)
+        {
+            break;
+        }
+        if (x < k)
+        {
+            count++;
+        }
+    }
+
+    Console.WriteLine(count);
+    //series 15
+    int k = int.Parse(Console.ReadLine());
+    int i = 0;
+    int f= 0;
+
+    while (true)
+    {
+        int x = int.Parse(Console.ReadLine());
+        if (x == 0)
+        {
+            break;
+        }
+
+        i++;
+        if (x > k && f== 0)
+        {
+            f= i;
+        }
+    }
+
+    Console.WriteLine(f);
+    
+    //series 16
+    int k = int.Parse(Console.ReadLine());
+    int i = 0;
+    int l = 0;
+
+    while (true)
+    {
+        int x = int.Parse(Console.ReadLine());
+        if (x == 0)
+        {
+            break;
+        }
+
+        i++;
+        if (x > k)
+        {
+            l = i;
+        }
+    }
+
+    Console.WriteLine(l);
+    //seeries 17
+    double b = double.Parse(Console.ReadLine());
+    int n = int.Parse(Console.ReadLine());
+    bool b1 = false;
+
+    for (int i = 0; i < n; i++)
+    {
+        double x = double.Parse(Console.ReadLine());
+
+        if (!b1 && b <= x)
+        {
+            Console.WriteLine(b);
+            b1 = true;
+        }
+
+        Console.WriteLine(x);
+    }
+
+    if (!b1)
+    {
+        Console.WriteLine(b);
+    }
+    //series 18
+    int n = int.Parse(Console.ReadLine());
+    int p = 0;
+
+    for (int i = 0; i < n; i++)
+    {
+        int x = int.Parse(Console.ReadLine());
+
+        if (i == 0 || x != p)
+        {
+            Console.WriteLine(x);
+            p = x;
+        }
+    }
 
 
-
+*/
 
 
 
