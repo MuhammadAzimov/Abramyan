@@ -1,10 +1,12 @@
 ﻿namespace Zadacha.Abramyan;
 
 public class Seriaes
-{
-    static void Main(string[] args)
+{  static void Main()
     {
         /*
+    static void Main(string[] args)
+    {
+
             //series 2
 
             double jam = 0;
@@ -97,10 +99,10 @@ public class Seriaes
 
                 Console.WriteLine(zarb);
             }
-            
+
 
         //series 7
-        
+
         double n=double .Parse(Console.ReadLine());
         double  jam = 0;
         for (double  i2 = 2; i2 <= n; i2++)
@@ -112,9 +114,9 @@ public class Seriaes
         }
 
         Console.WriteLine(jam);
-        
+
         //series 8
-        
+
         int n=int.Parse(Console.ReadLine());
         int k = 0;
         for (int i2 = 2; i2 <= n; i2++)
@@ -126,14 +128,14 @@ public class Seriaes
                 k++;
             }
         }
-        
+
         //sseries 9
-        
+
         int a=int.Parse(Console.ReadLine());
         int k = 0;
 
         for (int i2 = 2; i2 <= a; i2++)
-        {  
+        {
             int c=int.Parse(Console.ReadLine());
             if (c % 2 != 0)
             {
@@ -141,14 +143,14 @@ public class Seriaes
                 k++;
             }
         }
-        
+
         //series 20
-        
+
         int a=int.Parse(Console.ReadLine());
         bool k = false;
 
         for (int i2 = 2; i2 <= a; i2++)
-        {  
+        {
             int c=int.Parse(Console.ReadLine());
             if (c>0)
             {
@@ -157,17 +159,17 @@ public class Seriaes
         }
 
         Console.WriteLine(k);
-        
-        
+
+
         //series 2
-        
+
         int a=int.Parse(Console.ReadLine());
         int b=int.Parse(Console.ReadLine());
-        
+
         bool k = false;
 
         for (int i2 = 2; i2 <= a; i2++)
-        {  
+        {
             int c=int.Parse(Console.ReadLine());
             if (c<k)
             {
@@ -176,10 +178,10 @@ public class Seriaes
         }
 
         Console.WriteLine(k);
-        
+
         //series 22
-        
-        int c = 0; 
+
+        int c = 0;
         while (true)
         {
             int a = int.Parse(Console.ReadLine());
@@ -188,13 +190,13 @@ public class Seriaes
                 break;
             }
 
-            c++; 
+            c++;
         }
         Console.WriteLine(c);
     }
-    
+
     //series 23
-    
+
     int sum = 0;
 
     while (true)
@@ -211,7 +213,7 @@ public class Seriaes
     }
 
     Console.WriteLine(sum);
-    
+
     //series 24
     int k = int.Parse(Console.ReadLine());
     int count = 0;
@@ -251,7 +253,7 @@ public class Seriaes
     }
 
     Console.WriteLine(f);
-    
+
     //series 26
     int k = int.Parse(Console.ReadLine());
     int i2 = 0;
@@ -296,7 +298,7 @@ public class Seriaes
         Console.WriteLine(b);
     }
     //series 28
-    
+
     int n = int.Parse(Console.ReadLine());
     int p = 0;
 
@@ -310,7 +312,7 @@ public class Seriaes
             p = x;
         }
     }
-    
+
 
 
 
@@ -318,39 +320,39 @@ public class Seriaes
         //series 29
         int n = int.Parse(Console.ReadLine());
         int k = 0;
-        int p = int.Parse(Console.ReadLine()); 
+        int p = int.Parse(Console.ReadLine());
         for (int i2 = 2; i2 <= n; i2++)
         {
-            int c = int.Parse(Console.ReadLine()); 
+            int c = int.Parse(Console.ReadLine());
 
             if (c < p)
             {
                 Console.WriteLine(c);
                 k++;
             }
-            p = c; 
+            p = c;
         }
         Console.WriteLine();
         Console.WriteLine(k);
-        
+
         //series 20
         int n = int.Parse(Console.ReadLine());
         int k = 0;
-        int p = int.Parse(Console.ReadLine()); 
+        int p = int.Parse(Console.ReadLine());
         for (int i2 = 2; i2 <= n; i2++)
         {
-            int c = int.Parse(Console.ReadLine()); 
+            int c = int.Parse(Console.ReadLine());
 
             if (p<c)
             {
                 Console.WriteLine(p);
                 k++;
             }
-            p = c; 
+            p = c;
         }
         Console.WriteLine();
         Console.WriteLine(k);
-        
+
         //series 22
 
         int a = int.Parse(Console.ReadLine());
@@ -370,7 +372,7 @@ public class Seriaes
         Console.WriteLine(c);
 
         //series 22
-        
+
         int a = int.Parse(Console.ReadLine());
         double b=double.Parse(Console.ReadLine());
         double c = 0;
@@ -386,34 +388,34 @@ public class Seriaes
         }
 
         Console.WriteLine(c);
-        
+
         //series 23
-        
+
         int n = int.Parse(Console.ReadLine());
-        double a = double.Parse(Console.ReadLine()); 
-        double b = double.Parse(Console.ReadLine()); 
+        double a = double.Parse(Console.ReadLine());
+        double b = double.Parse(Console.ReadLine());
 
         int result = 0;
 
         for (int i = 3; i <= n; i++)
         {
-            double c = double.Parse(Console.ReadLine()); 
+            double c = double.Parse(Console.ReadLine());
 
             bool i1= (a > b) && (a > c);
             bool i2 = (a < b) && (a < c);
 
             if (!i1&& !i2 && result == 0)
             {
-                result = i - 1; 
+                result = i - 1;
             }
 
             b = a;
             a = c;
         }
         Console.WriteLine(result);
-        
+
         //series 24
-        
+
         int n = int.Parse(Console.ReadLine());
 
         int t = 0;
@@ -435,9 +437,9 @@ public class Seriaes
         }
 
         Console.WriteLine(l);
-        
+
         //series 25
-        
+
         int n = int.Parse(Console.ReadLine());
         bool f = false;
         int t = 0;
@@ -464,8 +466,76 @@ public class Seriaes
             }
         }
         Console.WriteLine(s);
-        
 
+
+
+    
+    
+    //series 26
+    
+    double k=double.Parse(Console.ReadLine());
+    double n = double.Parse(Console.ReadLine());
+    for(int i = 1;i<=n;i++)
+    {
+        double a = double.Parse(Console.ReadLine());
+        double r=Math.Pow(a, k);
+
+        Console.WriteLine(r);
+    }
+    
+    //series 27
+    
+    double n = double.Parse(Console.ReadLine());
+    for(int i = 1;i<=n;i++)
+    {
+        double a = double.Parse(Console.ReadLine());
+        double r=Math.Pow(a, i);
+
+        Console.WriteLine(r);
+    }
+    
+    //series 28
+    
+    int n=int.Parse(Console.ReadLine());
+    for (int i = n; i >= 1; i--)
+    {
+        int a=int.Parse(Console.ReadLine());
+        double d = Math.Pow(a, i);
+
+        Console.WriteLine(d);
+    }
+    
+    //series 29
+    
+    int k=int.Parse(Console.ReadLine());
+    int n=int.Parse(Console.ReadLine());
+    int sum = 0;
+    for (int i = 1; i <= k; i++)
+    {
+        for (int j = 1; j <= n; j++)
+        {
+            int a=int.Parse(Console.ReadLine());
+            sum += a;
+            Console.WriteLine(sum);
+        }
+    }
+    
+    //series 30
+    
+    int k=int.Parse(Console.ReadLine());
+    int n=int.Parse(Console.ReadLine());
+    
+    for (int i = 1; i <= k; i++)
+    {
+        int sum = 0;
+        for (int j = 1; j <= n; j++)
+        {
+            int a=int.Parse(Console.ReadLine());
+            sum += a;
+        }
+        Console.WriteLine(sum);
+    }
+    
 */
 
     }
