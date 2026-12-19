@@ -536,7 +536,123 @@ public class Seriaes
         Console.WriteLine(sum);
     }
     
-*/
+    
+    
 
+
+        
+        //series 31
+
+        int k = int.Parse(Console.ReadLine());
+        int n=int.Parse(Console.ReadLine());
+
+        int count = 0;
+        for (int i = 1; i <= k; i++)
+        {
+            bool f = false;
+            for (int j = 1; j <= n; j++)
+            {
+                int s=int.Parse(Console.ReadLine());
+
+                if (s == i)
+                {
+                    f=true;
+                }
+                if (f)
+                {
+                   count++; 
+                }
+            }
+        }
+        
+        
+        //series 32
+        
+        int k = int.Parse(Console.ReadLine());
+        int n=int.Parse(Console.ReadLine());
+        for (int i = 1; i <= k; i++)
+        {
+            int f = 0;
+            for (int j = 1; j <= n; j++)
+            {
+                int s=int.Parse(Console.ReadLine());
+
+                if (s == 2&&f==0)
+                {
+                    f = j;
+                }
+               
+            }
+        }
+        
+        //series 33
+        
+        int k = int.Parse(Console.ReadLine());
+        int n = int.Parse(Console.ReadLine());
+
+        for (int i = 1; i <= k; i++)
+        {
+            int f = 0;
+
+            for (int j = 1; j <= n; j++)
+            {
+                int s = int.Parse(Console.ReadLine());
+
+                if (s == 2 )
+                {
+                    f = j;
+                }
+            }
+
+            Console.WriteLine(f);
+        }
+        
+        //series 34
+        
+        int k = int.Parse(Console.ReadLine());
+        int n = int.Parse(Console.ReadLine());
+        for (int i = 1; i <= k; i++)
+        {
+            int sum = 0;
+            bool found = false;
+            for (int j = 1; j <= n; j++)
+            {
+                int a=int.Parse(Console.ReadLine());
+                sum += a;
+                if (a == 2)
+                {
+                    found = true;
+                }
+            }
+
+            Console.WriteLine(found );
+            Console.WriteLine(0);
+        }
+        
+        //series 35
+        
+        
+        int k = int.Parse(Console.ReadLine());
+        int t = 0;
+
+        for (int i = 1; i <= k; i++)
+        {
+            int l = 0;
+            int a = int.Parse(Console.ReadLine());
+
+            while (a != 0)
+            {
+                l++;
+                a = int.Parse(Console.ReadLine());
+            }
+
+            Console.WriteLine(l);
+            t += l;
+        }
+
+        Console.WriteLine(t);
+        */
+        
+        
     }
 }
