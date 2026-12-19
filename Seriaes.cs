@@ -651,8 +651,164 @@ public class Seriaes
         }
 
         Console.WriteLine(t);
-        */
+         
         
         
+        
+        //series 36
+        
+        int k = int.Parse(Console.ReadLine());
+        int count = 0;
+
+        for (int i = 1; i <= k; i++)
+        {
+            int p = int.Parse(Console.ReadLine());
+            int c = int.Parse(Console.ReadLine());
+            bool i= true;
+
+            while (c != 0)
+            {
+                if (c <= p)
+                {
+                    i= false;
+                }
+                p = c;
+                c = int.Parse(Console.ReadLine());
+            }
+
+            if (i)
+            {
+                count++;
+            }
+        }
+
+        Console.WriteLine(count);
+        
+        //series 37
+        
+        int k = int.Parse(Console.ReadLine());
+        int count = 0;
+
+        for (int i = 1; i <= k; i++)
+        {
+            int p= int.Parse(Console.ReadLine());
+            int c = int.Parse(Console.ReadLine());
+            bool i = true;
+            bool i1 = true;
+
+            while (c != 0)
+            {
+                if (c <= p) i = false;
+                if (c >= p) i1 = false;
+
+                p= c;
+                c = int.Parse(Console.ReadLine());
+            }
+
+            if (i || i1)
+            {
+                count++;
+            }
+        }
+
+        Console.WriteLine(count);
+        
+        //series 38
+        
+        int k = int.Parse(Console.ReadLine());
+
+        for (int i = 1; i <= k; i++)
+        {
+            int t = int.Parse(Console.ReadLine());
+            int f = int.Parse(Console.ReadLine());
+            bool d = true;
+            bool l = true;
+
+            while (f != 0)
+            {
+                if (f <= t) d = false;
+                if (f >= t) l = false;
+
+                t = f;
+                f = int.Parse(Console.ReadLine());
+            }
+
+            if (d)
+                Console.WriteLine(1);
+            else if (l)
+                Console.WriteLine(-1);
+            else
+                Console.WriteLine(0);
+            
+            
+            
+            //series 39
+            
+            int k = int.Parse(Console.ReadLine());
+            int count = 0;
+
+            for (int i = 1; i <= k; i++)
+            {
+                int a = int.Parse(Console.ReadLine());
+                int c= int.Parse(Console.ReadLine());
+                int n = int.Parse(Console.ReadLine());
+                bool y = true;
+
+                while (n != 0)
+                {
+                    bool t = (c> a && c> n) || (c< a && c< n);
+                    if (!t)
+                    {
+                        y = false;
+                    }
+
+                    a = c;
+                    c= n;
+                    n = int.Parse(Console.ReadLine());
+                }
+
+                if (y)
+                {
+                    count++;
+                }
+            }
+
+            Console.WriteLine(count);
+        }
+        
+        //series 40
+        
+        int k = int.Parse(Console.ReadLine());
+
+        for (int i = 1; i <= k; i++)
+        {
+            int a= int.Parse(Console.ReadLine());
+            int b = int.Parse(Console.ReadLine());
+            int d= int.Parse(Console.ReadLine());
+
+            int i = 2; 
+            int f = 0;
+
+            while (g != 0)
+            {
+                bool tooth = (b > a&& b > g) || (b < a&& b < g);
+                if (!tooth && f == 0)
+                {
+                    f = i + 1; 
+                }
+
+                i++;
+                a= b;
+                b = g;
+               d= int.Parse(Console.ReadLine());
+            }
+
+            if (f == 0)
+                Console.WriteLine(i); 
+            else
+                Console.WriteLine(f);
+            
+            */
+        }
     }
 }
