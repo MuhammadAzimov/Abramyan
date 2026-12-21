@@ -1,8 +1,7 @@
 ﻿namespace Zadacha.Abramyan;
 
 public class Seriaes
-{  static void Main()
-    {
+{  
         /*
     static void Main(string[] args)
     {
@@ -810,5 +809,4 @@ public class Seriaes
             
             */
         }
-    }
-}
+    
