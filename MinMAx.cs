@@ -105,9 +105,144 @@ public class MinMAb
 
     Console.WriteLine(maxIndex);
     Console.WriteLine(max);
-    */
+    
 
+// minmax 6
 
+    int n = int.Parse(Console.ReadLine());
+    int x = int.Parse(Console.ReadLine());
+
+    int min = x, max = x;
+    int f = 1, l = 1;
+
+    for (int i = 2; i <= n; i++)
+    {
+      x = int.Parse(Console.ReadLine());
+      if (x < min) { min = x; f = i; }
+      if (x >= max) { max = x; l = i; }
+    }
+
+    Console.WriteLine($"{f} {l}");
+    
+    //minmax 7
+    
+    int n = int.Parse(Console.ReadLine());
+    int x = int.Parse(Console.ReadLine());
+
+    int min = x, max = x;
+    int f = 1, l = 1;
+
+    for (int i = 2; i <= n; i++)
+    {
+      x = int.Parse(Console.ReadLine());
+      if (x > max) { max = x; f = i; }
+      if (x <= min) { min = x; l = i; }
+    }
+
+    Console.WriteLine($"{f} {l}");
+    
+    //minmax 8
+    
+    int n = int.Parse(Console.ReadLine());
+    int x = int.Parse(Console.ReadLine());
+
+    int min = x;
+    int f = 1, l = 1;
+
+    for (int i = 2; i <= n; i++)
+    {
+      x = int.Parse(Console.ReadLine());
+      if (x < min)
+      {
+        min = x;
+        f = i;
+        l = i;
+      }
+      else if (x == min)
+      {
+        l = i;
+      }
+    }
+
+    Console.WriteLine($"{f} {l}");
+    
+    //minmax 9
+    
+    int n = int.Parse(Console.ReadLine());
+    int x = int.Parse(Console.ReadLine());
+
+    int max = x;
+    int d = 1, k = 1;
+
+    for (int i = 2; i <= n; i++)
+    {
+      x = int.Parse(Console.ReadLine());
+      if (x > max)
+      {
+        max = x;
+        d = i;
+        k = i;
+      }
+      else if (x == max)
+      {
+        k = i;
+      }
+    }
+
+    Console.WriteLine($"{d} {k}");
+    
+    //minmax 10
+    int n = int.Parse(Console.ReadLine());
+    int x = int.Parse(Console.ReadLine());
+
+    int min = x, max = x;
+    int min1= 1, max1= 1;
+
+    for (int i = 2; i <= n; i++)
+    {
+      x = int.Parse(Console.ReadLine());
+      if (x < min) { min = x; min1= i; }
+      if (x > max) { max = x; max1= i; }
+    }
+
+    int c= Math.Min(min1, max1);
+    Console.WriteLine(c);
+    
+    //minmax 11
+    
+    int n = int.Parse(Console.ReadLine());
+    int x = int.Parse(Console.ReadLine());
+
+    int min = x, max = x;
+    int minx = 1, maxx = 1;
+
+    for (int i = 2; i <= n; i++)
+    {
+      x = int.Parse(Console.ReadLine());
+      if (x <= min) { min = x; minx = i; }
+      if (x >= max) { max = x; maxx = i; }
+    }
+
+    int v = Math.Max(minx, maxx);
+    Console.WriteLine(v);
+//mimax 12
+
+    int n = int.Parse(Console.ReadLine());
+    double min= 0;
+    bool f = false;
+
+    for (int i = 1; i <= n; i++)
+    {
+      double x = double.Parse(Console.ReadLine());
+      if (x > 0 && (!f || x < min))
+      {
+        min= x;
+        f = true;
+      }
+    }
+
+    Console.WriteLine(f ? min: 0);
+*/
   }
 
 }
