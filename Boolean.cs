@@ -1,9 +1,10 @@
-﻿namespace Zadacha.Abramyan;
+﻿using System.Globalization;
+
+namespace Zadacha.Abramyan;
 
 public class Boolean
 {
-    static void Main(string[] args)
-    {
+  
         /*
         //boolean 1
         
@@ -171,8 +172,193 @@ public class Boolean
         bool c = (Math.Abs(x1 - x2) == 1 && Math.Abs(y1 - y2) == 2) || 
                        (Math.Abs(x1 - x2) == 2 && Math.Abs(y1 - y2) == 1);                                                     
         Console.WriteLine(c);
-        */
+        
+        
+        //boolean 11
 
 
-    }
+        int  a =int.Parse(Console.ReadLine());
+        int   b=int.Parse(Console.ReadLine());
+        bool t = a % 2 == b % 2;
+        Console.WriteLine(t);
+        
+        //booolean 12
+        
+        int a=int.Parse(Console.ReadLine());
+        int b=int.Parse(Console.ReadLine());
+        int c=int.Parse(Console.ReadLine());
+
+   bool t = (a > 0 && b > 0 && c > 0);
+   Console.WriteLine(t);
+   
+   //boolean 13
+   
+   
+
+   int a=int.Parse(Console.ReadLine());
+   int b=int.Parse(Console.ReadLine());
+   int c=int.Parse(Console.ReadLine());
+
+   bool t = (a > 0 ||b > 0 || c > 0);
+   Console.WriteLine(t);
+   
+   
+   //boolean 14
+   
+   
+   int a=int.Parse(Console.ReadLine());
+   int b=int.Parse(Console.ReadLine());
+   int c=int.Parse(Console.ReadLine());
+   bool t=a > 0 && b <= 0 && c <= 0;
+   bool t1=a <= 0 && b > 0 && c <= 0;
+   bool t2=a <= 0 && b <= 0 && c > 0;
+   bool result = t || t1 || t2;
+   Console.WriteLine(result );
+
+        
+        //boolean 15
+        
+        
+
+        int a=int.Parse(Console.ReadLine());
+        int b=int.Parse(Console.ReadLine());
+        int c=int.Parse(Console.ReadLine());
+         bool t = a > 0 && b > 0 && c <= 0;
+         bool t1 = a > 0 && c > 0 && b <= 0;
+         bool t2 = b > 0 && c > 0 && a <= 0;
+        bool result = t || t1 || t2;
+        Console.WriteLine(result );
+   
+        //boolean 16
+        
+        int a=int.Parse(Console.ReadLine());
+        bool t =a>0&& a >= 10 && a <= 99;
+        bool t1=a >= 10 && a <= 99 && a % 2 == 0;
+        bool result=(t&& t1);
+        Console.WriteLine(result );
+
+
+        //boolean 17
+        
+        int a=int.Parse(Console.ReadLine());
+        bool t = a >= 100 && a <= 999;
+        bool t1 = a % 2 != 0;
+        bool result=(t&& t1);
+        Console.WriteLine(result );
+        
+        //bolean 18
+        
+        
+ 
+        int a=int.Parse(Console.ReadLine());
+        int b=int.Parse(Console.ReadLine());
+        int c=int.Parse(Console.ReadLine());
+        bool t = a == b ||  a == c || b == c;
+
+        Console.WriteLine(t );
+     
+        
+        //boolean 19
+        
+        int a=int.Parse(Console.ReadLine());
+        int b=int.Parse(Console.ReadLine());
+        int c=int.Parse(Console.ReadLine());
+        bool t = a == -b ||  a == -c || b == -c;
+
+        Console.WriteLine(t );
+        
+        
+        //boolean 20
+        
+        int a = int.Parse(Console.ReadLine());
+        int s = a / 100;
+        int d = (a % 100) / 10;
+        int v = a % 10;
+
+        bool t = s != d && s != v && d != v;
+        Console.WriteLine(t);
+        
+       
+        //boolean 21
+        
+        int a = int.Parse(Console.ReadLine());
+        int s = a / 100;
+        int d = (a % 100) / 10;
+        int v = a % 10;
+
+        bool t = s < d && d < v;
+        Console.WriteLine(t);
+     
+        //boolean 22
+        
+        int a = int.Parse(Console.ReadLine());
+        int s = a / 100;
+        int d = (a % 100) / 10;
+        int v = a % 10;
+
+        bool t = (s < d && d < v) || (s > d && d > v);
+        Console.WriteLine(t);
+        
+        //bolean 23
+        
+        int a = int.Parse(Console.ReadLine());
+        int s = a / 100;
+        int d = (a % 100) / 10;
+        int v = a % 10;
+
+        bool t = s == v;
+        Console.WriteLine(t);
+        
+        //boolean 24
+        double a = double.Parse(Console.ReadLine());
+        double b = double.Parse(Console.ReadLine());
+        double c = double.Parse(Console.ReadLine());
+
+        double d = b * b - 4 * a * c;
+        bool t = d >= 0;
+        Console.WriteLine(t);
+        //boolean 25
+        double x = double.Parse(Console.ReadLine());
+        double y = double.Parse(Console.ReadLine());
+
+        bool t = x < 0 && y > 0;
+        Console.WriteLine(t);
+        //Bollean 26
+        double x = double.Parse(Console.ReadLine());
+        double y = double.Parse(Console.ReadLine());
+
+        bool t = x > 0 && y < 0;
+        Console.WriteLine(t);
+        //Boolean 27
+        double x = double.Parse(Console.ReadLine());
+        double y = double.Parse(Console.ReadLine());
+
+        bool t = x < 0 && y != 0;
+        Console.WriteLine(t);
+        //boooelan 28
+        double x = double.Parse(Console.ReadLine());
+        double y = double.Parse(Console.ReadLine());
+
+        bool t = (x > 0 && y > 0) || (x < 0 && y < 0);
+        Console.WriteLine(t);
+        //boolean 29
+        
+        double x = double.Parse(Console.ReadLine());
+        double y = double.Parse(Console.ReadLine());
+        double x1 = double.Parse(Console.ReadLine());
+        double y1 = double.Parse(Console.ReadLine());
+        double x2 = double.Parse(Console.ReadLine());
+        double y2 = double.Parse(Console.ReadLine());
+
+        bool t = (x > x1 && x < x2) && (y > y2 && y < y1);
+        Console.WriteLine(t);*/
+        
+        
+        
+
+
+
+
+
+
 }
