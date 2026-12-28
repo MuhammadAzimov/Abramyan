@@ -345,7 +345,152 @@ public class MinMAb
 
       Console.WriteLine(minI - 1);
       
+      
+
+        //minmax 18
+        
+       
+        int n = int.Parse(Console.ReadLine());
+        int max = 0;
+        int first = 0;
+        int last = 0;
+        for (int i = 1; i <= n; i++)
+        {
+          Console.Write($"a[{i}]: ");
+          int num = int.Parse(Console.ReadLine());
+
+          if (i == 1)
+          {
+            max = num;
+            first = i;
+            last = i;
+          }
+          else if (num > max)
+          {
+            max = num;
+            first = i;
+            last = i;
+          }
+          else if (num == max)
+          {
+            last = i;
+          }
+        }
+
+        if (first == last)
+          Console.WriteLine(0);
+        else
+          Console.WriteLine(last - first - 1);
+  }
+  
+  //minmax 19
+  
+  int n = int.Parse(Console.ReadLine());
+  int min = 0;
+  int count = 0;
+    for (int i = 1; i <= n; i++)
+  {
+    Console.Write($"a[{i}]: ");
+    int num = int.Parse(Console.ReadLine());
+
+    if (i == 1)
+    {
+      min = num;
+      count = 1;
+    }
+    else if (num < min)
+    {
+      min = num;
+      count = 1;
+    }
+    else if (num == min)
+    {
+      count++;
+    }
+  
+
+  Console.WriteLine(count );
+  
+  //minmax 20
+  
+  int n = int.Parse(Console.ReadLine());
+  int min = 0, max = 0;
+  int min1= 0, max1= 0;
+  for (int i = 1; i <= n; i++)
+  {
+    int num = int.Parse(Console.ReadLine());
+    if (i == 1)
+    {
+      min = max = num;
+      min1= max1= 1;
+    }
+    else
+    {
+      if (num < min)
+      {
+        min = num;
+        min1= 1;
+      }
+      else if (num == min)
+      {
+        min1++;
+      }
+
+      if (num > max)
+      {
+        max = num;
+        max1= 1;
+      }
+      else if (num == max)
+      {
+        max1++;
+      }
+      
+      //minmax 21
+      
+      int n = int.Parse(Console.ReadLine());
+      double min = 0, max = 0, sum = 0;
+      for (int i = 1; i <= n; i++)
+      {
+        double num = double.Parse(Console.ReadLine());
+        sum += num;
+
+        if (i == 1)
+        {
+          min = max = num;
+        }
+        else
+        {
+          if (num < min) min = num;
+          if (num > max) max = num;
+        }
+      }
+
+      double average = (sum - min - max) / (n - 2);
+  
+      //minmax 22
+      
+      int n = int.Parse(Console.ReadLine());
+      double min1 = double.MaxValue; 
+      double min2 = double.MaxValue; 
+
+      for (int i = 1; i <= n; i++)
+      {
+        Console.Write($"a[{i}]: ");
+        double num = double.Parse(Console.ReadLine());
+
+        if (num < min1)
+        {
+          min2 = min1;
+          min1 = num;
+        }
+        else if (num < min2)
+        {
+          min2 = num;
+        }
+      }
+
+      Console.WriteLine($"{min1} {min2}");
       */
   }
-
 }
