@@ -246,7 +246,143 @@ class Begin
         double x = (c1 * b2 - c2 * b1) / d;
         double y = (a1 * c2 - a2 * c1) / d;
         Console.WriteLine(x);
-        Console.WriteLine(y);*/
+        Console.WriteLine(y);
+ 
+          
+          //begin 21
+        
+                  
+                 
+                  double x1 =double.Parse(Console.ReadLine());
+                  double y1 =double.Parse(Console.ReadLine());
+                  double x2 =double.Parse(Console.ReadLine());
+                  double y2 =double.Parse(Console.ReadLine());
+                  double x3 =double.Parse(Console.ReadLine());
+                  double y3 =double.Parse(Console.ReadLine());
+                  double a = Math.Sqrt(Math.Pow(x2 - x1, 2) + Math.Pow(y2 - y1, 2));
+                  double b = Math.Sqrt(Math.Pow(x3 - x2, 2) + Math.Pow(y3 - y2, 2));
+                  double c = Math.Sqrt(Math.Pow(x1 - x3, 2) + Math.Pow(y1 - y3, 2));
+                  double P = a + b + c;
+                  double p = P / 2;
+                  double S = Math.Sqrt(p * (p - a) * (p - b) * (p - c));
+                  Console.WriteLine( p);
+                  Console.WriteLine(s);
+                  
+                  
+                  //begin 22
+                  
+                  
+                  double a = double.Parse(Console.ReadLine());
+                  double b = double.Parse(Console.ReadLine());
+
+                  double temp = a;
+                  a = b;
+                  b = temp;
+
+                  Console.WriteLine($"A = {a}, B = {b}");
+                  
+                  
+                  //begin 23
+                  
+                  
+                  double a = double.Parse(Console.ReadLine());
+                  double b = double.Parse(Console.ReadLine());
+                  double c = double.Parse(Console.ReadLine());
+
+                  double tempC = c;
+                  c = b;
+                  b = a;
+                  a = tempC;
+
+                  Console.WriteLine($"A = {a}, B = {b}, C = {c}");
+                      
+                      
+                  
+                  // begin 24
+                  
+                  
+                  double a = double.Parse(Console.ReadLine());
+                  double b = double.Parse(Console.ReadLine());
+                  double c = double.Parse(Console.ReadLine());
+
+                  double tempB = b;
+                  b = c;
+                  c = a;
+                  a = tempB;
+
+                  Console.WriteLine($"A = {a}, B = {b}, C = {c}");
+                      
+                  
+                  ///begin 25
+                  
+                  double x = double.Parse(Console.ReadLine());
+
+                  double x2 = x * x;
+                  double x6 = x2 * x2 * x2;
+                  double y = 3 * x6 - 6 * x2 - 7;
+
+                  Console.WriteLine($"y = {y}");
+                      
+                      
+                      
+                      //begin 26
+                      
+                      double x = double.Parse(Console.ReadLine());
+
+                      double d = x - 3;
+                      double d3 = d * d * d;
+                      double d6 = d3 * d3;
+                      double y = 4 * d6 - 7 * d3 + 2;
+
+                      Console.WriteLine($"y = {y}");
+
+                          
+                          
+                          //begin 27
+                          
+                          
+                          double a = double.Parse(Console.ReadLine());
+
+                          double a2 = a * a;      
+                          double a4 = a2 * a2;    
+                          double a8 = a4 * a4;    
+
+                          Console.WriteLine($"A^2 = {a2}");
+                          Console.WriteLine($"A^4 = {a4}");
+                          Console.WriteLine($"A^8 = {a8}");
+                              
+                              
+                              //begin 28
+                              
+                              
+                              
+                              double a = double.Parse(Console.ReadLine());
+
+                              double a2 = a * a;      
+                              double a3 = a2 * a;     
+                              double a5 = a2 * a3;    
+                              double a10 = a5 * a5;   
+                              double a15 = a10 * a5;  
+
+                              Console.WriteLine($"A^2 = {a2}");
+                              Console.WriteLine($"A^3 = {a3}");
+                              Console.WriteLine($"A^5 = {a5}");
+                              Console.WriteLine($"A^10 = {a10}");
+                              Console.WriteLine($"A^15 = {a15}");
+                                  
+                                  //begin 29
+                                  
+                                  double alpha = double.Parse(Console.ReadLine());
+                                  const double pi = 3.14;
+
+                                  double r = alpha * pi / 180.0;
+
+                                  Console.WriteLine( r);
+                  
+                  
+                  
+                  
+              */
 
 
 
