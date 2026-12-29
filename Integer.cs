@@ -149,6 +149,77 @@ public class Integer
 
        Console.WriteLine(century);
        
-        */
-    }
+       
+        //integer 11
+        
+        int n = int.Parse(Console.ReadLine()!);
+        int a= n / 100;
+        int b= (n % 100) / 10;
+        int c= n % 10;
+        int jam = (a + b + c);
+        int zarb = (a * b * c);
+        Console.WriteLine(zarb);
+        Console.WriteLine(jam);
+        
+        //integer 12
+        int n = int.Parse(Console.ReadLine()!);
+        int a= n / 100;
+        int b= (n % 100) / 10;
+        int c= n % 10;
+        int res = c * 100 + b * 10 + a;
+        Console.WriteLine(res);
+        //integer 13
+        int n = int.Parse(Console.ReadLine()!);
+        int a = n / 100;
+        int b = n % 100; 
+        int res = b * 10 + a;
+        Console.WriteLine(res);
+        //integer 14
+        int n14 = int.Parse(Console.ReadLine()!);
+        int a = n14 % 10;
+        int b = n14 / 10; 
+        int res = a * 100 + b;
+        Console.WriteLine(res);
+        //intgerer 15
+       
+        int n = int.Parse(Console.ReadLine()!);
+        int a = n/ 100;
+        int b = (n % 100) / 10;
+        int c = n % 10;
+        int res = b * 100 + a * 10 + c;
+        Console.WriteLine(res);
 
+        // Integer16
+        int n= int.Parse(Console.ReadLine()!);
+        int a= n / 100;
+        int b= (n % 100) / 10;
+        int c= n % 10;
+        int=res = a * 100 + c * 10 + b;
+        Console.WriteLine(res);
+      
+        
+        //integer 17
+        
+     
+        int n = int.Parse(Console.ReadLine()!);
+        int res = (n % 1000) / 100;
+        Console.WriteLine(res);
+
+        // Integer18
+        int n= int.Parse(Console.ReadLine()!);
+        int res = (n/ 1000) % 10;
+        Console.WriteLine(res);
+
+        // Integer19
+        int n = int.Parse(Console.ReadLine()!);
+        int res = n / 60;
+        Console.WriteLine(res);        
+        
+
+*/
+
+
+
+
+       }
+    
