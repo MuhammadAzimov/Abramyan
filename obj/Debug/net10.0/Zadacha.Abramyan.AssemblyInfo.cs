@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Zadacha.Abramyan")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c05a6578abcf13ed07b6e7c04ef24b3212327dbc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+71da9ae061f14fd75d9e091f7a430bdd274a44f1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Zadacha.Abramyan")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Zadacha.Abramyan")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

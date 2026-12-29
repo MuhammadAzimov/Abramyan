@@ -2,7 +2,7 @@
 
 public class MinMAb
 {
-  static void Main()
+  static void stMain()
   {
 /*
     //minmax 1
@@ -40,9 +40,9 @@ public class MinMAb
     }
 
     Console.WriteLine(min);
-    
+
     //minmax 3
-    
+
     int n = int.Parse(Console.ReadLine());
 
     double a = double.Parse(Console.ReadLine());
@@ -62,9 +62,9 @@ public class MinMAb
     }
 
     Console.WriteLine(max);
-    
+
     //minmax  4
-    
+
     int  a = int .Parse(Console.ReadLine());
     int  b = int .Parse(Console.ReadLine());
 
@@ -74,15 +74,15 @@ public class MinMAb
     for (int i = 2; i <= n; i++)
     {
       int x = int.Parse(Console.ReadLine());
-      
-      if(x < min) 
+
+      if(x < min)
         mini = i;
     }
 
     Console.WriteLine(mini);
-    
+
     //minmax 5
-    
+
     int n = int.Parse(Console.ReadLine());
 
     double m = double.Parse(Console.ReadLine());
@@ -105,7 +105,7 @@ public class MinMAb
 
     Console.WriteLine(maxI);
     Console.WriteLine(max);
-    
+
 
 // minmax 6
 
@@ -123,9 +123,9 @@ public class MinMAb
     }
 
     Console.WriteLine($"{f} {l}");
-    
+
     //minmax 7
-    
+
     int n = int.Parse(Console.ReadLine());
     int x = int.Parse(Console.ReadLine());
 
@@ -140,9 +140,9 @@ public class MinMAb
     }
 
     Console.WriteLine($"{f} {l}");
-    
+
     //minmax 8
-    
+
     int n = int.Parse(Console.ReadLine());
     int x = int.Parse(Console.ReadLine());
 
@@ -165,9 +165,9 @@ public class MinMAb
     }
 
     Console.WriteLine($"{f} {l}");
-    
+
     //minmax 9
-    
+
     int n = int.Parse(Console.ReadLine());
     int x = int.Parse(Console.ReadLine());
 
@@ -190,7 +190,7 @@ public class MinMAb
     }
 
     Console.WriteLine($"{d} {k}");
-    
+
     //minmax 10
     int n = int.Parse(Console.ReadLine());
     int x = int.Parse(Console.ReadLine());
@@ -207,9 +207,9 @@ public class MinMAb
 
     int c= Math.Min(min1, max1);
     Console.WriteLine(c);
-    
+
     //minmax 11
-    
+
     int n = int.Parse(Console.ReadLine());
     int x = int.Parse(Console.ReadLine());
 
@@ -245,7 +245,7 @@ public class MinMAb
 
 
       //minmax 13
-      
+
       int n = int.Parse(Console.ReadLine());
       int max = 0;
       int maxI = 0;
@@ -265,9 +265,9 @@ public class MinMAb
 
       Console.WriteLine(maxI);
 
-      
+
       //minmax 14
-      
+
       double b = double.Parse(Console.ReadLine());
       double min = 0.0;
       int minI = 0;
@@ -286,9 +286,9 @@ public class MinMAb
       }
 
       Console.WriteLine($"{min} {minI}");
-      
+
       //minmax 15
-      
+
       double b = double.Parse(Console.ReadLine());
       double c = double.Parse(Console.ReadLine());
       double max = 0.0;
@@ -308,9 +308,9 @@ public class MinMAb
       }
 
       Console.WriteLine($"{max} {maxI}");
-      
+
       //minmax 16
-      
+
       int n = int.Parse(Console.ReadLine());
       int max = 0;
       int maxI = 0;
@@ -326,9 +326,9 @@ public class MinMAb
       }
 
       Console.WriteLine(n - maxI);
-      
+
       //minmax 17
-      
+
       int n = int.Parse(Console.ReadLine());
       int min = 0;
       int minI = 0;
@@ -344,12 +344,12 @@ public class MinMAb
       }
 
       Console.WriteLine(minI - 1);
-      
-      
+
+
 
         //minmax 18
-        
-       
+
+
         int n = int.Parse(Console.ReadLine());
         int max = 0;
         int first = 0;
@@ -382,9 +382,9 @@ public class MinMAb
         else
           Console.WriteLine(last - first - 1);
   }
-  
+
   //minmax 19
-  
+
   int n = int.Parse(Console.ReadLine());
   int min = 0;
   int count = 0;
@@ -407,12 +407,12 @@ public class MinMAb
     {
       count++;
     }
-  
+
 
   Console.WriteLine(count );
-  
+
   //minmax 20
-  
+
   int n = int.Parse(Console.ReadLine());
   int min = 0, max = 0;
   int min1= 0, max1= 0;
@@ -445,9 +445,9 @@ public class MinMAb
       {
         max1++;
       }
-      
+
       //minmax 21
-      
+
       int n = int.Parse(Console.ReadLine());
       double min = 0, max = 0, sum = 0;
       for (int i = 1; i <= n; i++)
@@ -467,12 +467,12 @@ public class MinMAb
       }
 
       double average = (sum - min - max) / (n - 2);
-  
+
       //minmax 22
-      
+
       int n = int.Parse(Console.ReadLine());
-      double min1 = double.MaxValue; 
-      double min2 = double.MaxValue; 
+      double min1 = double.MaxValue;
+      double min2 = double.MaxValue;
 
       for (int i = 1; i <= n; i++)
       {
@@ -491,6 +491,228 @@ public class MinMAb
       }
 
       Console.WriteLine($"{min1} {min2}");
-      */
+      
+
+    //minmax 23
+    
+    int n = int.Parse(Console.ReadLine());
+    double a = double.Parse(Console.ReadLine());
+    double b = double.Parse(Console.ReadLine());
+    double c = double.Parse(Console.ReadLine());
+
+    if (a < b) (a, b) = (b, a);
+    if (a < c) (a, c) = (c, a);
+    if (b < c) (b, c) = (c, b);
+
+    double max1 = a, max2 = b, max3 = c;
+
+    for (int i = 4; i <= n; i++)
+    {
+      double x = double.Parse(Console.ReadLine());
+
+      if (x >= max1)
+      {
+        max3 = max2;
+        max2 = max1;
+        max1 = x;
+      }
+      else if (x >= max2)
+      {
+        max3 = max2;
+        max2 = x;
+      }
+      else if (x > max3)
+      {
+        max3 = x;
+      }
+    }
+
+    Console.WriteLine($"{max1} {max2} {max3}");
+
+
+    
+    //minmax 24
+    
+    int n = int.Parse(Console.ReadLine());
+
+    double prev = double.Parse(Console.ReadLine());
+    double cr = double.Parse(Console.ReadLine());
+
+    double maxSum = prev + cr;
+    prev = cr;
+
+    for (int i = 3; i <= n; i++)
+    {
+      cr = double.Parse(Console.ReadLine());
+      double sum = prev + cr;
+
+      if (sum > maxSum)
+      {
+        maxSum = sum;
+      }
+
+      prev = cr;
+    }
+
+    Console.WriteLine(maxSum);
+    
+    //minmax 25
+    int n = int.Parse(Console.ReadLine());
+
+    double prev = double.Parse(Console.ReadLine());
+    double cr = double.Parse(Console.ReadLine());
+
+    double minProd = prev * cr;
+    int pos1 = 1;
+    int pos2 = 2;
+
+    prev = cr;
+
+    for (int i = 3; i <= n; i++)
+    {
+      cr = double.Parse(Console.ReadLine());
+      double prod = prev * cr;
+
+      if (prod < minProd)
+      {
+        minProd = prod;
+        pos1 = i - 1;
+        pos2 = i;
+      }
+
+      prev = cr;
+    }
+
+    Console.WriteLine($"{pos1} {pos2}");
+    //minmax 26
+    int n = int.Parse(Console.ReadLine());
+    int prev = int.Parse(Console.ReadLine());
+
+    int c = 1, cStart = 1;
+    int b = 1, beStart = 1;
+
+    for (int i = 2; i <= n; i++)
+    {
+      int x = int.Parse(Console.ReadLine());
+
+      if (x == prev)
+      {
+        c++;
+      }
+      else
+      {
+        c = 1;
+        cStart = i;
+      }
+
+      if (c > b)
+      {
+        b = c;
+        beStart = cStart;
+      }
+
+      prev = x;
+    }
+
+    Console.WriteLine($"{beStart} {b}");
+    //minmax 27
+    int n = int.Parse(Console.ReadLine());
+
+    int c1 = 0, curStart = 0;
+    int b2 = 0, bestStart = 0;
+
+    for (int i = 1; i <= n; i++)
+    {
+      int x = int.Parse(Console.ReadLine());
+
+      if (x == 1)
+      {
+        if (c1 == 0)
+          curStart = i;
+
+        c1++;
+
+        if (c1 > b2)
+        {
+          b2 = c1;
+          bestStart = curStart;
+        }
+      }
+      else
+      {
+        c1 = 0;
+      }
+    }
+
+    Console.WriteLine($"{bestStart} {b2}");
+    //minmax 28
+    int n = int.Parse(Console.ReadLine());
+    int first = int.Parse(Console.ReadLine());
+
+    int minVal = first;
+    int curLen = 1;
+    int bestLen = 1;
+
+    for (int i = 2; i <= n; i++)
+    {
+      int x = int.Parse(Console.ReadLine());
+
+      if (x < minVal)
+      {
+        minVal = x;
+        curLen = 1;
+        bestLen = 1;
+      }
+      else if (x == minVal)
+      {
+        curLen++;
+        if (curLen > bestLen)
+          bestLen = curLen;
+      }
+      else
+      {
+        curLen = 0;
+      }
+    }
+
+    Console.WriteLine(bestLen);
+    
+    //minamx 30
+    int n = int.Parse(Console.ReadLine());
+    int first = int.Parse(Console.ReadLine());
+
+    int maxVal = first;
+    int curLen = 1;
+    int bestLen = int.MaxValue;
+
+    for (int i = 2; i <= n; i++)
+    {
+      int x = int.Parse(Console.ReadLine());
+
+      if (x > maxVal)
+      {
+        maxVal = x;
+        curLen = 1;
+        bestLen = int.MaxValue;
+      }
+      else if (x == maxVal)
+      {
+        curLen++;
+      }
+      else
+      {
+        if (curLen > 0)
+        {
+          bestLen = Math.Min(bestLen, curLen);
+          curLen = 0;
+        }
+      }
+    }
+
+    if (curLen > 0)
+      bestLen = Math.Min(bestLen, curLen);
+
+    Console.WriteLine(bestLen);
+*/
   }
 }
